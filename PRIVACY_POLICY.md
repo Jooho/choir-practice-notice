@@ -1,0 +1,166 @@
+# Privacy Policy
+
+Version 4 — effective 9 December 2026
+
+> This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
+
+## 1. Short version
+
+Choir Practice has no accounts and collects no personal profile. Your scores stay on your device. A photo leaves your device only to be read by the recognition server, which deletes it as soon as it has answered. The recognition server is run by the developer. The app shows advertising supplied by Google, and Google collects some information from your device to do that (section 7). The developer runs no analytics of its own and does not sell your data.
+
+## 2. Who is responsible
+
+Choir Practice is made and run by one person, an individual developer, not a company. The developer is responsible for the data described here.
+
+Contact: jay.lee.public@gmail.com
+
+## 3. What is stored on your device
+
+- The songs produced from your photos, and your corrections.
+- The original photos, so you can compare them while correcting.
+- Library songs you copied into your own scores, and your changes to them.
+- Your settings (language, colours, sound, collections, touch buzz, screen rotation lock).
+- Your choices for each song, such as tempo.
+- Sound and video files you choose to save, in your device's Download folder.
+- The fact, date and version of your agreement to the terms.
+
+This data stays in the app's private storage, except the files you save to the Download folder. The developer cannot see any of it. It is not copied to the developer or to a cloud service by the app.
+
+Backup files are created only when you ask for one and go only where you send them. A backup file contains your songs and photos.
+
+## 4. What is sent to the recognition server, and why
+
+When you add a score, each photo is sent over an encrypted connection to the recognition server. The only purpose is to turn the photo into notes and words for you. Large photos are reduced in size first. Apart from the app's own access code, nothing else is sent with it: no name, account, contact or song title. The server:
+
+- keeps the photo only while it is being read, then deletes it,
+- returns the recognised notes and lyrics to the app,
+- keeps no copy of the photo or the result,
+- does not use your photos to train AI systems.
+
+Photos are read by software only; nobody looks at them.
+
+A photo of sheet music normally contains no personal information. Please do not send photos that show people, or pages with private handwritten notes you would not want to leave your device.
+
+The Library is packed inside the app. Opening, playing, copying or editing Library songs sends nothing to the server.
+
+When it is opened, the app also reads a short public notice from GitHub, a file-hosting service. The notice lists Library songs that have been taken out and the oldest version of the app that may still be used. Nothing about you or your songs is sent to read it; as with any download, GitHub sees the IP address of the request.
+
+## 5. Technical details of requests
+
+As with any internet service, the server and the network in front of it see the technical details of each request, such as the time and the IP address. The server does not write these down. It only remembers, for up to one hour and in its working memory, how many photos came from an address, so that nobody can overload it. The notes it writes for finding faults contain no address and no part of your photo.
+
+This is used only to keep the service running and to stop misuse. It is not used to identify you, is not combined with other data, and is not sold. The internet companies that carry the connection may keep their own records under their own rules.
+
+## 6. E-mail you send
+
+If you write to the developer, for example with a question or a copyright report, the developer receives your e-mail address and whatever you write. This is used only to answer you and to handle your request. Copyright reports are kept as long as they may be needed to show what was reported and what was done. Other messages are deleted when they are no longer needed. You can ask for your messages to be deleted.
+
+The substance of a copyright report may be passed to the source of the material, as the Copyright Policy explains. Your contact details are passed on only if you agree.
+
+## 7. Advertising
+
+The app shows advertisements supplied by Google AdMob, a service of Google. They appear on list screens, not on the screen where you read and play a score. Your scores, photos and song titles are never given to Google.
+
+To show and count advertisements, and to prevent fraud, Google's software inside the app may collect:
+
+- your device's advertising ID,
+- your IP address, from which a rough location (country or city) can be worked out,
+- information about your device, such as model, system version, language and screen size,
+- which advertisements were shown and whether you touched them,
+- technical information about how the advertising software runs, including crashes.
+
+Google receives this directly; the developer does not see it and only receives totals, such as how many advertisements were shown and what they earned. Google uses it under its own privacy policy: https://policies.google.com/privacy  How Google uses information from apps that show its advertisements: https://policies.google.com/technologies/partner-sites
+
+Your choices:
+
+- Where the law requires it, the app asks for your choice before advertisements are shown, and you can change it later in the app's settings.
+- In your device's settings (Google, then Ads) you can reset or delete your advertising ID. Without it, advertisements are not based on your interests.
+- Depending on your choice and your region, advertisements may be based on your interests or only on general things such as the app you are using and your rough location.
+
+Some laws call passing data to an advertising service "selling" or "sharing". The developer receives no money for your data as such, only for advertisements shown. If your law gives you the right to refuse such sharing, use the choices above or write to the developer.
+
+## 8. Who else is involved
+
+- **Hosting and network.** The recognition server runs on the developer's own computer, not at a hosting company. The internet companies that connect it carry the requests and see the technical details described in section 5.
+- **E-mail.** The contact address is a Gmail address, so messages you send are handled by Google as the e-mail provider.
+- **App store.** The store you installed the app from keeps its own records about installs and updates under its own privacy policy. The developer may see totals from the store, such as the number of installs and crash reports, but not who you are.
+- **Authorities.** Information is given to authorities only where the law requires it. The developer holds very little that could be given.
+
+- **Advertising.** Google, as described in section 7.
+- **The notice.** GitHub, which hosts the short public notice described in section 4.
+
+Apart from that, the developer does not sell, rent or share data with anyone.
+
+## 9. Where the server is
+
+The recognition server may be in a different country from yours. You can ask the developer where it currently is.
+
+Choir Practice is used around the world. When you add a score, your photo travels to the server to be read and is deleted there right after. The country where the server is may have different data protection rules from yours. Because the photo is not kept and no personal profile is made, the developer believes the risk is small. If you do not want a photo to leave your country, do not add scores by photo; the Library and songs already on your device work without the server.
+
+## 10. What is not collected
+
+The app does not ask for your name, e-mail address, contacts or location. The developer runs no analytics of its own. The only outside software that collects information is the advertising software described in section 7.
+
+## 11. Permissions and device features
+
+- **Camera and photos:** the app uses your device's own camera or picture chooser. It receives only the pictures of a score that you choose.
+- **Network:** to reach the recognition server, to read the notice and to load advertisements.
+- **Advertising ID:** used by the advertising software, as section 7 explains.
+- **Vibration:** for the short touch buzz. You can turn it off in the settings. No data is collected.
+- **Keep working in the background:** so that reading your photos is not cut off when you leave the screen. No data is collected.
+- **Screen rotation lock:** keeps the screen from turning while you practise. No data is collected.
+
+## 12. Files you share
+
+Song files, sound files, videos and backup files leave the app only when you export or share them, through your device's share function, to the destination you pick. What happens to them there is governed by that service and by the person who receives them. A song file you share contains the notes and words only; your photos are not put in it. A backup file contains your songs and your photos.
+
+## 13. How long things are kept
+
+- **On your device:** until you delete the song, clear the app's data or uninstall the app. Files in the Download folder and backup files stay until you delete them yourself.
+- **Photos on the server:** only for the moment they are being read.
+- **Technical details of a request:** up to one hour, in working memory only; see section 5.
+- **E-mail:** see section 6.
+- **Advertising information:** held by Google under its own rules; see section 7.
+
+## 14. Security
+
+- Photos travel to the server over an encrypted connection.
+- The server keeps no photos or results, so there is no store of users' scores that could leak.
+- Data on your device is in the app's private storage, protected by your device. Use a screen lock to protect it.
+- Backup files and exported files are not encrypted by the app. Keep them somewhere safe.
+
+No system is perfectly secure. If the developer learns of a problem that affects users' data, the developer will fix it and tell users in a suitable way, for example in the app or on the source code page.
+
+## 15. Your choices and your rights
+
+Most of your data is in your own hands:
+
+- **See and change:** your songs, photos and settings are in the app, where you can view and edit them.
+- **Take with you:** make a backup file or share a song file.
+- **Delete:** delete a song in the app, or uninstall the app to remove everything stored inside it.
+
+For the little the developer may hold (e-mails you sent), you can ask the developer the following. For information held by Google for advertising, use the choices in section 7 or Google's own tools.
+
+- what is held about you,
+- for a copy of it,
+- to correct it,
+- to delete it,
+- to stop or limit its use.
+
+Write to jay.lee.public@gmail.com. The developer answers as soon as possible, usually within a few days and in any case within a month. The server keeps no record of requests, so there is normally nothing about your use of the app that the developer could look up.
+
+Using these rights costs nothing, and you will not be treated differently for using them. Depending on where you live, you may also have the right to complain to your local data protection authority.
+
+## 16. Children
+
+The app is made for adults and is not directed at children. Advertising is limited to content suitable for general audiences. The developer asks no one for personal data. Children should use the app with the agreement of a parent or guardian, as the Terms of Use say. If you believe a child has sent personal information to the developer by e-mail, write to the developer and it will be deleted.
+
+## 17. Changes
+
+This policy may be updated. The version number and date at the top show which version applies. If analytics, accounts, online backup, a server that keeps data or another advertising service are added, this policy will be updated before those versions are released, and the app will ask for agreement again where the change is important.
+
+## 18. Contact
+
+Questions, requests and complaints about privacy: jay.lee.public@gmail.com
+
+Adapted in part from the Basecamp open-source policies (https://github.com/basecamp/policies) / CC BY 4.0
