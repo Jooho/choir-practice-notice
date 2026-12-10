@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Version 4 — effective 9 December 2026
+Version 5 — effective 10 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
@@ -59,7 +59,7 @@ The substance of a copyright report may be passed to the source of the material,
 
 ## 7. Advertising
 
-The app shows advertisements supplied by Google AdMob, a service of Google. They appear on list screens, not on the screen where you read and play a score. Your scores, photos and song titles are never given to Google.
+The app shows advertisements supplied by Google AdMob, a service of Google. A full-screen advertisement may appear when you open the app and after the app has read several pages of score for you, not on the screen where you read and play a score. Your scores, photos and song titles are never given to Google.
 
 To show and count advertisements, and to prevent fraud, Google's software inside the app may collect:
 

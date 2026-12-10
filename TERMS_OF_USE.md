@@ -1,6 +1,6 @@
 # Terms of Use
 
-Version 4 — effective 9 December 2026
+Version 5 — effective 10 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
@@ -54,7 +54,8 @@ You are responsible for what you import, make and share with the app.
 
 The app shows advertising, which pays for the app and its server. The advertisements are supplied by Google (AdMob), not chosen one by one by the developer.
 
-- Advertisements appear on list screens. They are not shown on the screen where you read and play a score.
+- A full-screen advertisement may appear when you open the app (at most once a day, and not on the day you first use the app) and after the app has read several pages of score for you. You can close it and carry on.
+- Advertisements are not shown on the screen where you read and play a score.
 - The developer is not responsible for what an advertisement says or offers, or for the websites and apps it leads to. If you follow an advertisement, you deal with that advertiser, under their terms.
 - An advertisement is not a recommendation by the developer.
 - If you see an advertisement that is offensive or misleading, please tell the developer.

@@ -1,6 +1,6 @@
 # Copyright Policy
 
-Version 4 — effective 9 December 2026
+Version 5 — effective 10 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
@@ -11,7 +11,7 @@ Choir Practice is a tool for recognising sheet music and practising it. Music ge
 - You bring it in, by photographing a score you have.
 - You open a song from the built-in Library, a set of about 145 old hymns that the developer prepared (see section 3).
 
-The app does not sell music. It shows advertising on list screens, never on the screen that shows a score. It does not run a place where users publish content to each other. Scores you bring in stay on your device; the developer does not hold them.
+The app does not sell music. It shows advertising when the app is opened and after scores have been read, never on the screen that shows a score. It does not run a place where users publish content to each other. Scores you bring in stay on your device; the developer does not hold them.
 
 ## 2. Copyright still applies to what you bring in
 
