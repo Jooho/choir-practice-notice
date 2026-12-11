@@ -1,16 +1,18 @@
 # Privacy Policy
 
-Version 5 — effective 10 December 2026
+Version 7 — effective 11 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
+> The app also shows this policy in its other languages. Those translations are there to help you; if a translation differs from this English text, the English text applies.
+
 ## 1. Short version
 
-Choir Practice has no accounts and collects no personal profile. Your scores stay on your device. A photo leaves your device only to be read by the recognition server, which deletes it as soon as it has answered. The recognition server is run by the developer. The app shows advertising supplied by Google, and Google collects some information from your device to do that (section 7). The developer runs no analytics of its own and does not sell your data.
+ChoirNote has no accounts and collects no personal profile. Your scores stay on your device. A photo, or a page of a PDF, leaves your device only to be read by the recognition server, which deletes it as soon as it has answered. The recognition server is run by the developer. The app shows advertising supplied by Google, and Google collects some information from your device to do that (section 7). If the app runs into an error, a short error report, without your scores or photos, is sent to the developer through Google (section 5). The developer runs no analytics of its own and does not sell your data.
 
 ## 2. Who is responsible
 
-Choir Practice is made and run by one person, an individual developer, not a company. The developer is responsible for the data described here.
+ChoirNote is made and run by one person, an individual developer, not a company. The developer is responsible for the data described here.
 
 Contact: jay.lee.public@gmail.com
 
@@ -30,7 +32,11 @@ Backup files are created only when you ask for one and go only where you send th
 
 ## 4. What is sent to the recognition server, and why
 
-When you add a score, each photo is sent over an encrypted connection to the recognition server. The only purpose is to turn the photo into notes and words for you. Large photos are reduced in size first. Apart from the app's own access code, nothing else is sent with it: no name, account, contact or song title. The server:
+When you add a score, each photo, or each page of a PDF turned into a picture, is sent over an encrypted connection to the recognition server. The only purpose is to turn it into notes and words for you. Large pictures are reduced in size first. A picture that is already small is sent as it is, so details your phone or camera stored inside the file, such as the date, the device model or, if your camera records it, the place, go with it; the server does not read or keep them.
+
+For a PDF, the text printed on its pages, such as the title, the words and the names of the composer and writer, is also sent, because it helps the server read the words correctly.
+
+Apart from that and the app's own access code, nothing is sent: no name, account or contact. The server:
 
 - keeps the photo only while it is being read, then deletes it,
 - returns the recognised notes and lyrics to the app,
@@ -47,9 +53,19 @@ When it is opened, the app also reads a short public notice from GitHub, a file-
 
 ## 5. Technical details of requests
 
-As with any internet service, the server and the network in front of it see the technical details of each request, such as the time and the IP address. The server does not write these down. It only remembers, for up to one hour and in its working memory, how many photos came from an address, so that nobody can overload it. The notes it writes for finding faults contain no address and no part of your photo.
+As with any internet service, the server and the network in front of it see the technical details of each request, such as the time and the IP address. The server does not write these down. It only remembers, for about one hour and in its working memory, how many photos came from an address, so that nobody can overload it. The notes it writes for finding faults contain no address and no part of your photo.
+
+The connection reaches the server through Cloudflare, a network company that protects the server from attacks and overload. The encrypted connection from your device ends at Cloudflare, which passes each request, photo included, on to the server. Cloudflare's systems therefore handle the photo while it is on its way and see the technical details of the request. Cloudflare does this under its own privacy policy: https://www.cloudflare.com/privacypolicy/
 
 This is used only to keep the service running and to stop misuse. It is not used to identify you, is not combined with other data, and is not sold. The internet companies that carry the connection may keep their own records under their own rules.
+
+### Error reports
+
+If something goes wrong in the app, it sends a short error report to the developer through Firebase Crashlytics, a Google service, so that the fault can be found and fixed. A report says what went wrong and where in the app's own code, the app version and the screen that was open. It also says some things about the device: its model, system version, language, free memory and storage, and which way it was turned. Crashlytics gives each installation of the app a random number, so that reports from the same phone can be counted together; it is not your name or your advertising ID.
+
+A report never contains your scores, photos, song titles, words, file names or the server's answers. Text quoted in an error message is taken out before it is sent.
+
+Reports are sent only after you have agreed to these terms. You can turn them off at any time in the app's settings, under Error reports; reports not yet sent are then deleted. Google keeps the reports for 90 days and handles them under its own privacy policy: https://policies.google.com/privacy  How Firebase handles data: https://firebase.google.com/support/privacy
 
 ## 6. E-mail you send
 
@@ -81,12 +97,13 @@ Some laws call passing data to an advertising service "selling" or "sharing". Th
 
 ## 8. Who else is involved
 
-- **Hosting and network.** The recognition server runs on the developer's own computer, not at a hosting company. The internet companies that connect it carry the requests and see the technical details described in section 5.
+- **Hosting and network.** The recognition server runs on the developer's own computer, not at a hosting company. The internet companies that connect it, Cloudflare among them, carry the requests and see the technical details described in section 5.
 - **E-mail.** The contact address is a Gmail address, so messages you send are handled by Google as the e-mail provider.
 - **App store.** The store you installed the app from keeps its own records about installs and updates under its own privacy policy. The developer may see totals from the store, such as the number of installs and crash reports, but not who you are.
 - **Authorities.** Information is given to authorities only where the law requires it. The developer holds very little that could be given.
 
 - **Advertising.** Google, as described in section 7.
+- **Error reports.** Google, through Firebase Crashlytics, as described in section 5.
 - **The notice.** GitHub, which hosts the short public notice described in section 4.
 
 Apart from that, the developer does not sell, rent or share data with anyone.
@@ -95,11 +112,11 @@ Apart from that, the developer does not sell, rent or share data with anyone.
 
 The recognition server may be in a different country from yours. You can ask the developer where it currently is.
 
-Choir Practice is used around the world. When you add a score, your photo travels to the server to be read and is deleted there right after. The country where the server is may have different data protection rules from yours. Because the photo is not kept and no personal profile is made, the developer believes the risk is small. If you do not want a photo to leave your country, do not add scores by photo; the Library and songs already on your device work without the server.
+ChoirNote is used around the world. When you add a score, your photo travels to the server to be read and is deleted there right after. The country where the server is may have different data protection rules from yours. Because the photo is not kept and no personal profile is made, the developer believes the risk is small. If you do not want a photo to leave your country, do not add scores by photo; the Library and songs already on your device work without the server.
 
 ## 10. What is not collected
 
-The app does not ask for your name, e-mail address, contacts or location. The developer runs no analytics of its own. The only outside software that collects information is the advertising software described in section 7.
+The app does not ask for your name, e-mail address, contacts or location. The developer runs no analytics of its own. The only outside software that collects information is the advertising software described in section 7 and the error reports described in section 5.
 
 ## 11. Permissions and device features
 
@@ -118,13 +135,14 @@ Song files, sound files, videos and backup files leave the app only when you exp
 
 - **On your device:** until you delete the song, clear the app's data or uninstall the app. Files in the Download folder and backup files stay until you delete them yourself.
 - **Photos on the server:** only for the moment they are being read.
-- **Technical details of a request:** up to one hour, in working memory only; see section 5.
+- **Technical details of a request:** about one hour, in working memory only; see section 5.
 - **E-mail:** see section 6.
+- **Error reports:** kept by Google for 90 days; see section 5.
 - **Advertising information:** held by Google under its own rules; see section 7.
 
 ## 14. Security
 
-- Photos travel to the server over an encrypted connection.
+- Photos travel over an encrypted connection to Cloudflare, which passes them on to the server (section 5).
 - The server keeps no photos or results, so there is no store of users' scores that could leak.
 - Data on your device is in the app's private storage, protected by your device. Use a screen lock to protect it.
 - Backup files and exported files are not encrypted by the app. Keep them somewhere safe.
@@ -139,7 +157,7 @@ Most of your data is in your own hands:
 - **Take with you:** make a backup file or share a song file.
 - **Delete:** delete a song in the app, or uninstall the app to remove everything stored inside it.
 
-For the little the developer may hold (e-mails you sent), you can ask the developer the following. For information held by Google for advertising, use the choices in section 7 or Google's own tools.
+For the little the developer may hold (e-mails you sent, and error reports), you can ask the developer the following. For information held by Google for advertising, use the choices in section 7 or Google's own tools.
 
 - what is held about you,
 - for a copy of it,

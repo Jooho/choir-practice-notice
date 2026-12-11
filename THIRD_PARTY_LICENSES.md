@@ -1,12 +1,13 @@
 # Third-Party Licenses
 
-Choir Practice is built with the following software and resources. Thank you to their authors.
+ChoirNote is built with the following software and resources. Thank you to their authors.
 
 ## In the app
 
 - **Verovio** (music engraving) — LGPL-3.0 — https://www.verovio.org — included unmodified as a separate file (`vendor/verovio-toolkit-wasm.js`) that can be replaced with another build.
 - **lamejs** (`@breezystack/lamejs`, MP3 encoding) — LGPL-3.0 — https://github.com/breezystack/lamejs — included unmodified as a separate file (`vendor/lamejs.iife.js`).
 - **mp4-muxer** (MP4 files) — MIT — https://github.com/Vanilagy/mp4-muxer
+- **PDF.js** (`pdfjs-dist`, opening PDF files on the device) — Apache-2.0 — https://github.com/mozilla/pdf.js — with its picture decoders OpenJPEG (BSD-2-Clause), a JBIG2 decoder from PDFium (BSD-3-Clause) and qcms (MIT), and the character maps and standard fonts it ships with, each under its own licence.
 - **Capacitor** and its App, Filesystem, Haptics, Screen Orientation and Share plugins (Android shell) — MIT — https://capacitorjs.com
 - **@capacitor-community/admob** (showing advertisements) — MIT — https://github.com/capacitor-community/admob
 - **Google Mobile Ads SDK** and **User Messaging Platform SDK** (advertisements and the consent form) — provided by Google under its own terms — https://developers.google.com/admob/terms

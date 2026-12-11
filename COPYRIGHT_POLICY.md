@@ -1,12 +1,12 @@
 # Copyright Policy
 
-Version 5 — effective 10 December 2026
+Version 7 — effective 11 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
 ## 1. What the app does and does not do
 
-Choir Practice is a tool for recognising sheet music and practising it. Music gets into the app in two ways:
+ChoirNote is a tool for recognising sheet music and practising it. Music gets into the app in two ways:
 
 - You bring it in, by photographing a score you have.
 - You open a song from the built-in Library, a set of about 145 old hymns that the developer prepared (see section 3).
@@ -36,7 +36,7 @@ What the developer cannot promise:
 - The developer relied on the dates given by the source. Each song has not been legally cleared one by one.
 - Copyright terms differ between countries. A work that is free in one country may still be protected in another.
 - A hymn book number shown with a song only points to that book. The arrangement printed in the book may differ and may be protected.
-- Hymn book names are used only to help you find a song. Choir Practice is not connected with, approved by or sponsored by the publishers of those books, and the Library is not taken from them.
+- Hymn book names are used only to help you find a song. ChoirNote is not connected with, approved by or sponsored by the publishers of those books, and the Library is not taken from them.
 
 If you plan to publish or sell something made from a Library song, please check the position in your own country first.
 
@@ -94,7 +94,7 @@ Please write in the body of the e-mail, not only in an attachment.
 
 ## 8. What happens after a report
 
-Choir Practice is run by one person, so the times below are honest estimates and not guarantees.
+ChoirNote is run by one person, so the times below are honest estimates and not guarantees.
 
 - **Reply.** The developer reads every report and usually answers within a few days.
 - **Questions.** If something needed is missing, the developer asks for it.

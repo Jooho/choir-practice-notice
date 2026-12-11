@@ -1,12 +1,12 @@
 # Terms of Use
 
-Version 5 — effective 10 December 2026
+Version 7 — effective 11 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
-## 1. What Choir Practice is, and who provides it
+## 1. What ChoirNote is, and who provides it
 
-Choir Practice is a tool for personal music practice and education. It costs nothing to use and is paid for by advertising. It plays the voices of a song (for example soprano, alto, tenor and bass) on a piano sound so that you can practise your part.
+ChoirNote is a tool for personal music practice and education. It costs nothing to use and is paid for by advertising. It plays the voices of a song (for example soprano, alto, tenor and bass) on a piano sound so that you can practise your part.
 
 Songs come into the app in two ways:
 
@@ -15,7 +15,7 @@ Songs come into the app in two ways:
 
 The app does not sell music and does not run a place where users publish content to each other.
 
-Choir Practice is made and run by one person, an individual developer, not a company. In these terms "the developer" means that person. Contact: jay.lee.public@gmail.com
+ChoirNote is made and run by one person, an individual developer, not a company. In these terms "the developer" means that person. Contact: jay.lee.public@gmail.com
 
 ## 2. Agreeing to these terms
 
