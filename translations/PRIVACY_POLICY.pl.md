@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-Wersja 7 — obowiązuje od 11 grudnia 2026 r.
+Wersja 9 — obowiązuje od 13 grudnia 2026 r.
 
 > Ten dokument został napisany przez twórcę aplikacji na podstawie zasad udostępnionych na otwartych licencjach. Nie został sprawdzony przez prawnika.
 
@@ -8,7 +8,7 @@ Wersja 7 — obowiązuje od 11 grudnia 2026 r.
 
 ## 1. W skrócie
 
-ChoirNote nie ma kont użytkowników i nie tworzy żadnego profilu osobowego. Twoje partytury pozostają na Twoim urządzeniu. Zdjęcie lub strona pliku PDF opuszcza Twoje urządzenie wyłącznie po to, aby odczytał je serwer rozpoznawania, który usuwa je, gdy tylko udzieli odpowiedzi. Serwer rozpoznawania jest prowadzony przez twórcę aplikacji. Aplikacja wyświetla reklamy dostarczane przez Google, a Google zbiera w tym celu niektóre informacje z Twojego urządzenia (punkt 7). Jeśli w aplikacji wystąpi błąd, krótki raport o błędzie, bez Twoich partytur i zdjęć, jest wysyłany do twórcy aplikacji za pośrednictwem Google (punkt 5). Twórca aplikacji nie prowadzi własnych analiz i nie sprzedaje Twoich danych.
+ChoirNote nie ma kont użytkowników i nie tworzy żadnego profilu osobowego. Twoje partytury pozostają na Twoim urządzeniu. Zdjęcie lub strona pliku PDF opuszcza Twoje urządzenie wyłącznie po to, aby serwer rozpoznawania je odczytał lub sprawdził; serwer usuwa je, gdy tylko udzieli odpowiedzi. Aby sprawdzić, czy na jednym zdjęciu nie ma dwóch pomieszanych utworów, zdjęcie jest wysyłane na serwer zaraz po dodaniu. Zdjęcia nie są przechowywane. Serwer rozpoznawania jest prowadzony przez twórcę aplikacji. Aplikacja wyświetla reklamy dostarczane przez Google, a Google zbiera w tym celu niektóre informacje z Twojego urządzenia (punkt 7). Jeśli w aplikacji wystąpi błąd, krótki raport o błędzie, bez Twoich partytur i zdjęć, jest wysyłany do twórcy aplikacji za pośrednictwem Google (punkt 5). Twórca aplikacji nie prowadzi własnych analiz i nie sprzedaje Twoich danych.
 
 ## 2. Kto odpowiada
 
@@ -32,13 +32,15 @@ Pliki kopii zapasowej są tworzone tylko wtedy, gdy o to poprosisz, i trafiają 
 
 ## 4. Co jest wysyłane na serwer rozpoznawania i w jakim celu
 
-Gdy dodajesz partyturę, każde zdjęcie lub każda strona pliku PDF zamieniona na obraz jest wysyłana szyfrowanym połączeniem na serwer rozpoznawania. Jedynym celem jest zamiana jej na nuty i słowa dla Ciebie. Duże obrazy są najpierw zmniejszane. Obraz, który jest już mały, jest wysyłany bez zmian, więc razem z nim trafiają informacje, które Twój telefon lub aparat zapisał w pliku, takie jak data, model urządzenia lub — jeśli Twój aparat je zapisuje — miejsce; serwer ich nie odczytuje ani nie przechowuje.
+Gdy dodajesz partyturę, każde zdjęcie lub każda strona pliku PDF zamieniona na obraz jest wysyłana szyfrowanym połączeniem na serwer rozpoznawania. Celem jest zamiana jej na nuty i słowa dla Ciebie oraz sprawdzenie, czy na zdjęciu nie ma drugiego utworu (poniżej). Duże obrazy są najpierw zmniejszane. Obraz, który jest już mały, jest wysyłany bez zmian, więc razem z nim trafiają informacje, które Twój telefon lub aparat zapisał w pliku, takie jak data, model urządzenia lub — jeśli Twój aparat je zapisuje — miejsce; serwer ich nie odczytuje ani nie przechowuje.
+
+Aby sprawdzić, czy na jednym zdjęciu nie ma dwóch pomieszanych utworów, każde zdjęcie jest wysyłane na serwer zaraz po dodaniu (kilka sekund później), zanim poprosisz o jego odczytanie, a także wtedy, gdy potem o to nie poprosisz. Serwer szuka tylko, gdzie na stronie stoją nagłówki utworów, takie jak numer pieśni i tytuł, odpowiada i od razu usuwa zdjęcie. Zdjęcia nie są przechowywane.
 
 W przypadku pliku PDF wysyłany jest również tekst wydrukowany na jego stronach, taki jak tytuł, słowa oraz nazwiska kompozytora i autora tekstu, ponieważ pomaga to serwerowi poprawnie odczytać słowa.
 
 Poza tym i poza własnym kodem dostępu aplikacji nic nie jest wysyłane: ani imię i nazwisko, ani konto, ani dane kontaktowe. Serwer:
 
-- przechowuje zdjęcie tylko podczas jego odczytywania, a potem je usuwa,
+- przechowuje zdjęcie tylko podczas jego odczytywania lub sprawdzania, a potem je usuwa,
 - zwraca do aplikacji rozpoznane nuty i słowa,
 - nie zachowuje kopii zdjęcia ani wyniku,
 - nie używa Twoich zdjęć do trenowania systemów sztucznej inteligencji.
@@ -75,7 +77,7 @@ Treść zgłoszenia dotyczącego praw autorskich może zostać przekazana źród
 
 ## 7. Reklamy
 
-Aplikacja wyświetla reklamy dostarczane przez Google AdMob, usługę Google. Reklama pełnoekranowa może pojawić się, gdy otwierasz aplikację, oraz po tym, jak aplikacja odczyta dla Ciebie kilka stron nut, ale nie na ekranie, na którym czytasz i odtwarzasz partyturę. Twoje partytury, zdjęcia i tytuły utworów nigdy nie są przekazywane Google.
+Aplikacja wyświetla reklamy dostarczane przez Google AdMob, usługę Google. Reklama pełnoekranowa może pojawić się, gdy otwierasz aplikację, co jakiś czas, gdy wracasz do listy swoich partytur, oraz gdy prosisz aplikację o odczytanie stron nut, ale nie na ekranie, na którym czytasz i odtwarzasz partyturę. Możesz też zdecydować się obejrzeć jedną reklamę do końca, za co aplikacja odczytuje dla Ciebie za darmo więcej stron, a niektóre reklamy nie pojawiają się przez kilka godzin. Aplikacja liczy wyłącznie na Twoim urządzeniu, ile stron odczytała dziś dla Ciebie, ile odczyta za darmo i kiedy ostatnio wyświetlono reklamę; te dane nie są nigdzie wysyłane. Twoje partytury, zdjęcia i tytuły utworów nigdy nie są przekazywane Google.
 
 Aby wyświetlać i liczyć reklamy oraz zapobiegać oszustwom, oprogramowanie Google w aplikacji może zbierać:
 
@@ -112,7 +114,7 @@ Poza tym twórca aplikacji nie sprzedaje, nie wynajmuje ani nie udostępnia dany
 
 Serwer rozpoznawania może znajdować się w innym kraju niż Twój. Możesz zapytać twórcę aplikacji, gdzie obecnie się znajduje.
 
-Z ChoirNote korzystają ludzie na całym świecie. Gdy dodajesz partyturę, Twoje zdjęcie trafia na serwer, aby zostało odczytane, i jest tam usuwane zaraz potem. W kraju, w którym znajduje się serwer, mogą obowiązywać inne zasady ochrony danych niż w Twoim. Ponieważ zdjęcie nie jest przechowywane i nie jest tworzony żaden profil osobowy, twórca aplikacji uważa, że ryzyko jest niewielkie. Jeśli nie chcesz, aby zdjęcie opuszczało Twój kraj, nie dodawaj partytur za pomocą zdjęć; Biblioteka i utwory, które już są na Twoim urządzeniu, działają bez serwera.
+Z ChoirNote korzystają ludzie na całym świecie. Gdy dodajesz partyturę, Twoje zdjęcie trafia na serwer, aby zostało sprawdzone i odczytane, i za każdym razem jest tam usuwane zaraz potem. W kraju, w którym znajduje się serwer, mogą obowiązywać inne zasady ochrony danych niż w Twoim. Ponieważ zdjęcie nie jest przechowywane i nie jest tworzony żaden profil osobowy, twórca aplikacji uważa, że ryzyko jest niewielkie. Jeśli nie chcesz, aby zdjęcie opuszczało Twój kraj, nie dodawaj partytur za pomocą zdjęć; Biblioteka i utwory, które już są na Twoim urządzeniu, działają bez serwera.
 
 ## 10. Czego się nie zbiera
 
@@ -134,7 +136,7 @@ Pliki utworów, pliki dźwiękowe, filmy i pliki kopii zapasowej opuszczają apl
 ## 13. Jak długo dane są przechowywane
 
 - **Na Twoim urządzeniu:** dopóki nie usuniesz utworu, nie wyczyścisz danych aplikacji lub nie odinstalujesz aplikacji. Pliki w folderze Pobrane i pliki kopii zapasowej pozostają, dopóki ich samodzielnie nie usuniesz.
-- **Zdjęcia na serwerze:** tylko przez chwilę, w której są odczytywane.
+- **Zdjęcia na serwerze:** tylko przez chwilę, w której są odczytywane lub sprawdzane.
 - **Szczegóły techniczne żądania:** około godziny, wyłącznie w pamięci roboczej; zob. punkt 5.
 - **E-mail:** zob. punkt 6.
 - **Raporty o błędach:** przechowywane przez Google przez 90 dni; zob. punkt 5.

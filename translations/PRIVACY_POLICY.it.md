@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-Versione 7 — in vigore dall'11 dicembre 2026
+Versione 9 — in vigore dal 13 dicembre 2026
 
 > Questo documento è stato scritto dallo sviluppatore prendendo come riferimento informative con licenza aperta. Non è stato esaminato da un avvocato.
 
@@ -8,7 +8,7 @@ Versione 7 — in vigore dall'11 dicembre 2026
 
 ## 1. In breve
 
-ChoirNote non ha account e non raccoglie alcun profilo personale. I tuoi spartiti restano sul tuo dispositivo. Una foto, o una pagina di un PDF, lascia il tuo dispositivo solo per essere letta dal server di riconoscimento, che la elimina appena ha fornito la risposta. Il server di riconoscimento è gestito dallo sviluppatore. L'app mostra pubblicità fornita da Google, e per farlo Google raccoglie alcune informazioni dal tuo dispositivo (sezione 7). Se l'app incontra un errore, una breve segnalazione di errore, senza i tuoi spartiti o le tue foto, viene inviata allo sviluppatore tramite Google (sezione 5). Lo sviluppatore non usa strumenti di analisi propri e non vende i tuoi dati.
+ChoirNote non ha account e non raccoglie alcun profilo personale. I tuoi spartiti restano sul tuo dispositivo. Una foto, o una pagina di un PDF, lascia il tuo dispositivo solo per essere letta o controllata dal server di riconoscimento, che la elimina appena ha fornito la risposta. Per controllare se in una foto ci sono due brani mescolati, la foto viene inviata al server subito dopo che l'hai aggiunta. Le foto non vengono conservate. Il server di riconoscimento è gestito dallo sviluppatore. L'app mostra pubblicità fornita da Google, e per farlo Google raccoglie alcune informazioni dal tuo dispositivo (sezione 7). Se l'app incontra un errore, una breve segnalazione di errore, senza i tuoi spartiti o le tue foto, viene inviata allo sviluppatore tramite Google (sezione 5). Lo sviluppatore non usa strumenti di analisi propri e non vende i tuoi dati.
 
 ## 2. Chi è responsabile
 
@@ -32,13 +32,15 @@ I file di backup vengono creati solo quando ne chiedi uno e vanno solo dove li i
 
 ## 4. Che cosa viene inviato al server di riconoscimento, e perché
 
-Quando aggiungi uno spartito, ogni foto, o ogni pagina di un PDF trasformata in immagine, viene inviata al server di riconoscimento tramite una connessione cifrata. L'unico scopo è trasformarla per te in note e parole. Le immagini grandi vengono prima ridotte. Un'immagine già piccola viene inviata così com'è, quindi i dettagli che il tuo telefono o la tua fotocamera hanno salvato nel file, come la data, il modello del dispositivo o, se la tua fotocamera lo registra, il luogo, vengono inviati insieme all'immagine; il server non li legge e non li conserva.
+Quando aggiungi uno spartito, ogni foto, o ogni pagina di un PDF trasformata in immagine, viene inviata al server di riconoscimento tramite una connessione cifrata. Lo scopo è trasformarla per te in note e parole, e controllare se una foto contiene un secondo brano (vedi sotto). Le immagini grandi vengono prima ridotte. Un'immagine già piccola viene inviata così com'è, quindi i dettagli che il tuo telefono o la tua fotocamera hanno salvato nel file, come la data, il modello del dispositivo o, se la tua fotocamera lo registra, il luogo, vengono inviati insieme all'immagine; il server non li legge e non li conserva.
+
+Per controllare se in una foto ci sono due brani mescolati, ogni foto viene inviata al server subito dopo che l'hai aggiunta (qualche secondo dopo), prima che tu chieda di leggerla, e anche se poi non lo chiedi. Il server cerca soltanto dove si trovano nella pagina i titoli dei brani, come il numero dell'inno e il titolo, risponde ed elimina subito la foto. Le foto non vengono conservate.
 
 Per un PDF viene inviato anche il testo stampato sulle pagine, come il titolo, le parole e i nomi del compositore e dell'autore del testo, perché aiuta il server a leggere correttamente le parole.
 
 A parte questo e il codice di accesso dell'app stessa, non viene inviato nulla: nessun nome, account o contatto. Il server:
 
-- conserva la foto solo mentre la legge, poi la elimina,
+- conserva la foto solo mentre la legge o la controlla, poi la elimina,
 - restituisce all'app le note e le parole riconosciute,
 - non conserva alcuna copia della foto né del risultato,
 - non usa le tue foto per addestrare sistemi di intelligenza artificiale.
@@ -75,7 +77,7 @@ Il contenuto di una segnalazione sul diritto d'autore può essere trasmesso alla
 
 ## 7. Pubblicità
 
-L'app mostra annunci forniti da Google AdMob, un servizio di Google. Un annuncio a schermo intero può comparire quando apri l'app e dopo che l'app ha letto per te diverse pagine di spartito, non nella schermata in cui leggi e riproduci uno spartito. I tuoi spartiti, le tue foto e i titoli dei tuoi brani non vengono mai forniti a Google.
+L'app mostra annunci forniti da Google AdMob, un servizio di Google. Un annuncio a schermo intero può comparire quando apri l'app, ogni tanto quando torni all'elenco dei tuoi spartiti, e quando chiedi all'app di leggere pagine di spartito, non nella schermata in cui leggi e riproduci uno spartito. Puoi anche scegliere di guardare un annuncio fino alla fine: in cambio l'app legge gratis altre pagine per te e alcuni annunci non compaiono per alcune ore. L'app conta, solo sul tuo dispositivo, quante pagine ha letto per te oggi, quante ne leggerà gratis e quando è stato mostrato l'ultimo annuncio; questi conteggi non vengono inviati da nessuna parte. I tuoi spartiti, le tue foto e i titoli dei tuoi brani non vengono mai forniti a Google.
 
 Per mostrare e contare gli annunci, e per prevenire le frodi, il software di Google all'interno dell'app può raccogliere:
 
@@ -112,7 +114,7 @@ A parte questo, lo sviluppatore non vende, non affitta e non condivide dati con 
 
 Il server di riconoscimento può trovarsi in un paese diverso dal tuo. Puoi chiedere allo sviluppatore dove si trova attualmente.
 
-ChoirNote è usato in tutto il mondo. Quando aggiungi uno spartito, la tua foto viaggia fino al server per essere letta e lì viene eliminata subito dopo. Il paese in cui si trova il server può avere norme sulla protezione dei dati diverse dalle tue. Poiché la foto non viene conservata e non viene creato alcun profilo personale, lo sviluppatore ritiene che il rischio sia basso. Se non vuoi che una foto lasci il tuo paese, non aggiungere spartiti tramite foto; la Biblioteca e i brani già presenti sul tuo dispositivo funzionano senza il server.
+ChoirNote è usato in tutto il mondo. Quando aggiungi uno spartito, la tua foto viaggia fino al server per essere controllata e letta, e ogni volta lì viene eliminata subito dopo. Il paese in cui si trova il server può avere norme sulla protezione dei dati diverse dalle tue. Poiché la foto non viene conservata e non viene creato alcun profilo personale, lo sviluppatore ritiene che il rischio sia basso. Se non vuoi che una foto lasci il tuo paese, non aggiungere spartiti tramite foto; la Biblioteca e i brani già presenti sul tuo dispositivo funzionano senza il server.
 
 ## 10. Che cosa non viene raccolto
 
@@ -134,7 +136,7 @@ I file dei brani, i file audio, i video e i file di backup escono dall'app solo 
 ## 13. Per quanto tempo vengono conservati i dati
 
 - **Sul tuo dispositivo:** finché non elimini il brano, non cancelli i dati dell'app o non disinstalli l'app. I file nella cartella Download e i file di backup restano finché non li elimini tu.
-- **Foto sul server:** solo per il momento in cui vengono lette.
+- **Foto sul server:** solo per il momento in cui vengono lette o controllate.
 - **Dettagli tecnici di una richiesta:** circa un'ora, solo nella memoria di lavoro; vedi la sezione 5.
 - **E-mail:** vedi la sezione 6.
 - **Segnalazioni di errore:** conservate da Google per 90 giorni; vedi la sezione 5.

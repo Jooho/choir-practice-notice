@@ -1,6 +1,6 @@
 # Patakaran sa Privacy
 
-Bersyon 7 — may bisa simula 11 Disyembre 2026
+Bersyon 9 — may bisa simula 13 Disyembre 2026
 
 > Isinulat ang dokumentong ito ng developer batay sa mga patakarang may bukas na lisensya (openly licensed). Hindi pa ito nasuri ng isang abogado.
 
@@ -8,7 +8,7 @@ Bersyon 7 — may bisa simula 11 Disyembre 2026
 
 ## 1. Maikling bersyon
 
-Walang account ang ChoirNote at hindi ito nangongolekta ng personal na profile. Nananatili sa device mo ang mga piyesa mo. Ang isang photo, o isang pahina ng PDF, ay lumalabas lang sa device mo para basahin ng recognition server, na bumubura rito agad kapag nakasagot na ito. Ang developer ang nagpapatakbo ng recognition server. Nagpapakita ang app ng mga patalastas na mula sa Google, at para magawa iyon, nangongolekta ang Google ng ilang impormasyon mula sa device mo (seksyon 7). Kapag nagkaroon ng error ang app, isang maikling error report, na wala ang mga piyesa o photo mo, ang ipinapadala sa developer sa pamamagitan ng Google (seksyon 5). Walang sariling analytics na pinapatakbo ang developer at hindi nito ibinebenta ang data mo.
+Walang account ang ChoirNote at hindi ito nangongolekta ng personal na profile. Nananatili sa device mo ang mga piyesa mo. Ang isang photo, o isang pahina ng PDF, ay lumalabas lang sa device mo para basahin o suriin ng recognition server, na bumubura rito agad kapag nakasagot na ito. Para malaman kung may dalawang awit na magkahalo sa isang photo, ipinapadala ang photo sa server agad pagkatapos mo itong idagdag. Hindi itinatago ang mga photo. Ang developer ang nagpapatakbo ng recognition server. Nagpapakita ang app ng mga patalastas na mula sa Google, at para magawa iyon, nangongolekta ang Google ng ilang impormasyon mula sa device mo (seksyon 7). Kapag nagkaroon ng error ang app, isang maikling error report, na wala ang mga piyesa o photo mo, ang ipinapadala sa developer sa pamamagitan ng Google (seksyon 5). Walang sariling analytics na pinapatakbo ang developer at hindi nito ibinebenta ang data mo.
 
 ## 2. Sino ang may pananagutan
 
@@ -32,13 +32,15 @@ Gumagawa lang ng mga backup file kapag hiniling mo, at napupunta lang ang mga it
 
 ## 4. Ano ang ipinapadala sa recognition server, at bakit
 
-Kapag nagdagdag ka ng piyesa, ang bawat photo, o bawat pahina ng PDF na ginawang larawan, ay ipinapadala sa recognition server sa pamamagitan ng naka-encrypt na koneksyon. Ang tanging layunin ay gawin itong mga nota at liriko para sa iyo. Pinaliliit muna ang malalaking larawan. Ang larawang maliit na ay ipinapadala nang ganoon na lang, kaya kasama nitong naipapadala ang mga detalyeng itinago ng phone o camera mo sa loob ng file, gaya ng petsa, modelo ng device o, kung itinatala ito ng camera mo, ang lugar; hindi ito binabasa o itinatago ng server.
+Kapag nagdagdag ka ng piyesa, ang bawat photo, o bawat pahina ng PDF na ginawang larawan, ay ipinapadala sa recognition server sa pamamagitan ng naka-encrypt na koneksyon. Ang layunin ay gawin itong mga nota at liriko para sa iyo, at suriin kung may pangalawang awit sa isang photo (tingnan sa ibaba). Pinaliliit muna ang malalaking larawan. Ang larawang maliit na ay ipinapadala nang ganoon na lang, kaya kasama nitong naipapadala ang mga detalyeng itinago ng phone o camera mo sa loob ng file, gaya ng petsa, modelo ng device o, kung itinatala ito ng camera mo, ang lugar; hindi ito binabasa o itinatago ng server.
+
+Para malaman kung may dalawang awit na magkahalo sa isang photo, ipinapadala ang bawat photo sa server agad pagkatapos mo itong idagdag (ilang segundo pagkatapos), bago mo ipabasa ito, at kahit hindi mo na ito ipabasa. Hinahanap lang ng server kung nasaan sa pahina ang mga pamagat ng awit, gaya ng numero ng himno at pamagat, sumasagot, at binubura agad ang photo. Hindi itinatago ang mga photo.
 
 Para sa PDF, ipinapadala rin ang tekstong nakalimbag sa mga pahina nito, gaya ng pamagat, ang liriko at ang mga pangalan ng kompositor at ng sumulat ng liriko, dahil nakatutulong ito sa server na mabasa nang tama ang liriko.
 
 Bukod doon at sa sariling access code ng app, wala nang ibang ipinapadala: walang pangalan, account o contact. Ang server ay:
 
-- nagtatago lang ng photo habang binabasa ito, at pagkatapos ay binubura ito,
+- nagtatago lang ng photo habang binabasa o sinusuri ito, at pagkatapos ay binubura ito,
 - nagbabalik sa app ng mga nakilalang nota at liriko,
 - hindi nagtatago ng kopya ng photo o ng resulta,
 - hindi gumagamit ng mga photo mo para magsanay ng mga AI system.
@@ -75,7 +77,7 @@ Ang nilalaman ng isang ulat sa copyright ay maaaring ipasa sa pinagmulan ng mate
 
 ## 7. Patalastas
 
-Nagpapakita ang app ng mga patalastas na mula sa Google AdMob, isang serbisyo ng Google. Maaaring lumabas ang isang full-screen na patalastas kapag binuksan mo ang app at pagkatapos mabasa ng app para sa iyo ang ilang pahina ng piyesa, pero hindi sa screen kung saan mo binabasa at pinapatugtog ang isang piyesa. Hindi kailanman ibinibigay sa Google ang mga piyesa, photo at pamagat ng kanta mo.
+Nagpapakita ang app ng mga patalastas na mula sa Google AdMob, isang serbisyo ng Google. Maaaring lumabas ang isang full-screen na patalastas kapag binuksan mo ang app, paminsan-minsan kapag bumalik ka sa listahan mo ng mga piyesa, at kapag ipinabasa mo sa app ang mga pahina ng piyesa, pero hindi sa screen kung saan mo binabasa at pinapatugtog ang isang piyesa. Maaari mo ring piliing panoorin ang isang patalastas hanggang dulo, at kapalit nito ay magbabasa ang app ng mas maraming pahina para sa iyo nang libre at hindi lalabas ang ilang patalastas sa loob ng ilang oras. Binibilang ng app, sa device mo lamang, kung ilang pahina na ang nabasa nito para sa iyo ngayong araw, kung ilan ang babasahin nito nang libre, at kung kailan huling ipinakita ang isang patalastas; hindi ipinapadala kahit saan ang mga bilang na ito. Hindi kailanman ibinibigay sa Google ang mga piyesa, photo at pamagat ng kanta mo.
 
 Para magpakita at magbilang ng mga patalastas, at para pigilan ang pandaraya, maaaring kolektahin ng software ng Google sa loob ng app ang:
 
@@ -112,7 +114,7 @@ Bukod doon, hindi nagbebenta, nagpapaupa o nagbabahagi ng data ang developer sa 
 
 Maaaring nasa ibang bansa ang recognition server kaysa sa bansa mo. Puwede mong tanungin ang developer kung nasaan ito sa kasalukuyan.
 
-Ginagamit ang ChoirNote sa buong mundo. Kapag nagdagdag ka ng piyesa, bumibiyahe ang photo mo papunta sa server para basahin at binubura ito roon agad pagkatapos. Maaaring iba ang mga patakaran sa proteksyon ng data sa bansa kung nasaan ang server kaysa sa bansa mo. Dahil hindi itinatago ang photo at walang ginagawang personal na profile, naniniwala ang developer na maliit ang panganib. Kung ayaw mong lumabas ng bansa mo ang isang photo, huwag magdagdag ng mga piyesa gamit ang photo; gumagana nang walang server ang Library at ang mga kantang nasa device mo na.
+Ginagamit ang ChoirNote sa buong mundo. Kapag nagdagdag ka ng piyesa, bumibiyahe ang photo mo papunta sa server para suriin at basahin, at binubura ito roon agad pagkatapos sa bawat pagkakataon. Maaaring iba ang mga patakaran sa proteksyon ng data sa bansa kung nasaan ang server kaysa sa bansa mo. Dahil hindi itinatago ang photo at walang ginagawang personal na profile, naniniwala ang developer na maliit ang panganib. Kung ayaw mong lumabas ng bansa mo ang isang photo, huwag magdagdag ng mga piyesa gamit ang photo; gumagana nang walang server ang Library at ang mga kantang nasa device mo na.
 
 ## 10. Ano ang hindi kinokolekta
 
@@ -134,7 +136,7 @@ Lumalabas lang sa app ang mga song file, sound file, video at backup file kapag 
 ## 13. Gaano katagal itinatago ang mga bagay
 
 - **Sa device mo:** hanggang burahin mo ang kanta, i-clear ang data ng app o i-uninstall ang app. Nananatili ang mga file sa Download folder at ang mga backup file hanggang ikaw mismo ang magbura sa mga ito.
-- **Mga photo sa server:** sa sandali lang na binabasa ang mga ito.
+- **Mga photo sa server:** sa sandali lang na binabasa o sinusuri ang mga ito.
 - **Mga teknikal na detalye ng isang request:** mga isang oras, sa working memory lang; tingnan ang seksyon 5.
 - **E-mail:** tingnan ang seksyon 6.
 - **Mga error report:** itinatago ng Google nang 90 araw; tingnan ang seksyon 5.

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Version 7 — effective 11 December 2026
+Version 9 — effective 13 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
@@ -8,7 +8,7 @@ Version 7 — effective 11 December 2026
 
 ## 1. Short version
 
-ChoirNote has no accounts and collects no personal profile. Your scores stay on your device. A photo, or a page of a PDF, leaves your device only to be read by the recognition server, which deletes it as soon as it has answered. The recognition server is run by the developer. The app shows advertising supplied by Google, and Google collects some information from your device to do that (section 7). If the app runs into an error, a short error report, without your scores or photos, is sent to the developer through Google (section 5). The developer runs no analytics of its own and does not sell your data.
+ChoirNote has no accounts and collects no personal profile. Your scores stay on your device. A photo, or a page of a PDF, leaves your device only to be read or checked by the recognition server, which deletes it as soon as it has answered. To check whether two songs are mixed in one photo, the photo is sent to the server right after you add it. Photos are not stored. The recognition server is run by the developer. The app shows advertising supplied by Google, and Google collects some information from your device to do that (section 7). If the app runs into an error, a short error report, without your scores or photos, is sent to the developer through Google (section 5). The developer runs no analytics of its own and does not sell your data.
 
 ## 2. Who is responsible
 
@@ -32,13 +32,15 @@ Backup files are created only when you ask for one and go only where you send th
 
 ## 4. What is sent to the recognition server, and why
 
-When you add a score, each photo, or each page of a PDF turned into a picture, is sent over an encrypted connection to the recognition server. The only purpose is to turn it into notes and words for you. Large pictures are reduced in size first. A picture that is already small is sent as it is, so details your phone or camera stored inside the file, such as the date, the device model or, if your camera records it, the place, go with it; the server does not read or keep them.
+When you add a score, each photo, or each page of a PDF turned into a picture, is sent over an encrypted connection to the recognition server. The purpose is to turn it into notes and words for you, and to check a photo for a second song (below). Large pictures are reduced in size first. A picture that is already small is sent as it is, so details your phone or camera stored inside the file, such as the date, the device model or, if your camera records it, the place, go with it; the server does not read or keep them.
+
+To check whether two songs are mixed in one photo, each photo is sent to the server right after you add it (a few seconds later), before you ask for it to be read, and even if you then do not. The server only looks for where song headings, such as a hymn number and a title, stand on the page, answers, and deletes the photo at once. Photos are not stored.
 
 For a PDF, the text printed on its pages, such as the title, the words and the names of the composer and writer, is also sent, because it helps the server read the words correctly.
 
 Apart from that and the app's own access code, nothing is sent: no name, account or contact. The server:
 
-- keeps the photo only while it is being read, then deletes it,
+- keeps the photo only while it is being read or checked, then deletes it,
 - returns the recognised notes and lyrics to the app,
 - keeps no copy of the photo or the result,
 - does not use your photos to train AI systems.
@@ -75,7 +77,7 @@ The substance of a copyright report may be passed to the source of the material,
 
 ## 7. Advertising
 
-The app shows advertisements supplied by Google AdMob, a service of Google. A full-screen advertisement may appear when you open the app and after the app has read several pages of score for you, not on the screen where you read and play a score. Your scores, photos and song titles are never given to Google.
+The app shows advertisements supplied by Google AdMob, a service of Google. A full-screen advertisement may appear when you open the app, now and then when you come back to your list of scores, and when you ask the app to read pages of score, not on the screen where you read and play a score. You may also choose to watch one advertisement to its end, for which the app reads more pages for you free and some advertisements do not appear for some hours. The app counts on your device alone how many pages it has read for you today, how many it will read free, and when an advertisement was last shown; these counts are not sent anywhere. Your scores, photos and song titles are never given to Google.
 
 To show and count advertisements, and to prevent fraud, Google's software inside the app may collect:
 
@@ -112,7 +114,7 @@ Apart from that, the developer does not sell, rent or share data with anyone.
 
 The recognition server may be in a different country from yours. You can ask the developer where it currently is.
 
-ChoirNote is used around the world. When you add a score, your photo travels to the server to be read and is deleted there right after. The country where the server is may have different data protection rules from yours. Because the photo is not kept and no personal profile is made, the developer believes the risk is small. If you do not want a photo to leave your country, do not add scores by photo; the Library and songs already on your device work without the server.
+ChoirNote is used around the world. When you add a score, your photo travels to the server to be checked and read, and is deleted there right after each time. The country where the server is may have different data protection rules from yours. Because the photo is not kept and no personal profile is made, the developer believes the risk is small. If you do not want a photo to leave your country, do not add scores by photo; the Library and songs already on your device work without the server.
 
 ## 10. What is not collected
 
@@ -134,7 +136,7 @@ Song files, sound files, videos and backup files leave the app only when you exp
 ## 13. How long things are kept
 
 - **On your device:** until you delete the song, clear the app's data or uninstall the app. Files in the Download folder and backup files stay until you delete them yourself.
-- **Photos on the server:** only for the moment they are being read.
+- **Photos on the server:** only for the moment they are being read or checked.
 - **Technical details of a request:** about one hour, in working memory only; see section 5.
 - **E-mail:** see section 6.
 - **Error reports:** kept by Google for 90 days; see section 5.

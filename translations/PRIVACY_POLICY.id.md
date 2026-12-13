@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-Versi 7 — berlaku mulai 11 Desember 2026
+Versi 9 — berlaku mulai 13 Desember 2026
 
 > Dokumen ini ditulis oleh pengembang dengan mengacu pada kebijakan-kebijakan berlisensi terbuka. Dokumen ini belum diperiksa oleh pengacara.
 
@@ -8,7 +8,7 @@ Versi 7 — berlaku mulai 11 Desember 2026
 
 ## 1. Ringkasan
 
-ChoirNote tidak memiliki akun dan tidak mengumpulkan profil pribadi. Partitur Anda tetap berada di perangkat Anda. Foto, atau halaman PDF, hanya keluar dari perangkat Anda untuk dibaca oleh server pengenalan, yang menghapusnya segera setelah memberikan jawaban. Server pengenalan dijalankan oleh pengembang. Aplikasi ini menampilkan iklan yang disediakan oleh Google, dan untuk itu Google mengumpulkan sejumlah informasi dari perangkat Anda (bagian 7). Jika aplikasi mengalami kesalahan, laporan kesalahan singkat, tanpa partitur atau foto Anda, dikirim ke pengembang melalui Google (bagian 5). Pengembang tidak menjalankan analitik sendiri dan tidak menjual data Anda.
+ChoirNote tidak memiliki akun dan tidak mengumpulkan profil pribadi. Partitur Anda tetap berada di perangkat Anda. Foto, atau halaman PDF, hanya keluar dari perangkat Anda untuk dibaca atau diperiksa oleh server pengenalan, yang menghapusnya segera setelah memberikan jawaban. Untuk memeriksa apakah ada dua lagu yang tercampur dalam satu foto, foto dikirim ke server segera setelah Anda menambahkannya. Foto tidak disimpan. Server pengenalan dijalankan oleh pengembang. Aplikasi ini menampilkan iklan yang disediakan oleh Google, dan untuk itu Google mengumpulkan sejumlah informasi dari perangkat Anda (bagian 7). Jika aplikasi mengalami kesalahan, laporan kesalahan singkat, tanpa partitur atau foto Anda, dikirim ke pengembang melalui Google (bagian 5). Pengembang tidak menjalankan analitik sendiri dan tidak menjual data Anda.
 
 ## 2. Siapa yang bertanggung jawab
 
@@ -32,13 +32,15 @@ File cadangan hanya dibuat jika Anda memintanya dan hanya dikirim ke tempat yang
 
 ## 4. Apa yang dikirim ke server pengenalan, dan mengapa
 
-Saat Anda menambahkan partitur, setiap foto, atau setiap halaman PDF yang diubah menjadi gambar, dikirim melalui sambungan terenkripsi ke server pengenalan. Satu-satunya tujuan adalah mengubahnya menjadi not dan lirik untuk Anda. Gambar yang besar diperkecil ukurannya terlebih dahulu. Gambar yang sudah kecil dikirim apa adanya, sehingga keterangan yang disimpan ponsel atau kamera Anda di dalam file, seperti tanggal, model perangkat, atau, jika kamera Anda mencatatnya, tempat pengambilan, ikut terkirim; server tidak membaca atau menyimpannya.
+Saat Anda menambahkan partitur, setiap foto, atau setiap halaman PDF yang diubah menjadi gambar, dikirim melalui sambungan terenkripsi ke server pengenalan. Tujuannya adalah mengubahnya menjadi not dan lirik untuk Anda, dan memeriksa apakah sebuah foto memuat lagu kedua (lihat di bawah). Gambar yang besar diperkecil ukurannya terlebih dahulu. Gambar yang sudah kecil dikirim apa adanya, sehingga keterangan yang disimpan ponsel atau kamera Anda di dalam file, seperti tanggal, model perangkat, atau, jika kamera Anda mencatatnya, tempat pengambilan, ikut terkirim; server tidak membaca atau menyimpannya.
+
+Untuk memeriksa apakah ada dua lagu yang tercampur dalam satu foto, setiap foto dikirim ke server segera setelah Anda menambahkannya (beberapa detik kemudian), sebelum Anda meminta foto itu dibaca, bahkan jika kemudian Anda tidak memintanya. Server hanya mencari letak judul lagu di halaman, seperti nomor kidung dan judul, memberi jawaban, lalu langsung menghapus foto. Foto tidak disimpan.
 
 Untuk PDF, teks yang tercetak di halamannya, seperti judul, lirik, dan nama komponis serta penulis lirik, juga dikirim, karena hal itu membantu server membaca lirik dengan benar.
 
 Selain itu dan kode akses milik aplikasi sendiri, tidak ada yang dikirim: tidak ada nama, akun, atau kontak. Server:
 
-- menyimpan foto hanya selama foto sedang dibaca, lalu menghapusnya,
+- menyimpan foto hanya selama foto sedang dibaca atau diperiksa, lalu menghapusnya,
 - mengembalikan not dan lirik yang dikenali ke aplikasi,
 - tidak menyimpan salinan foto maupun hasilnya,
 - tidak menggunakan foto Anda untuk melatih sistem AI.
@@ -75,7 +77,7 @@ Inti laporan hak cipta dapat diteruskan kepada sumber materi tersebut, sebagaima
 
 ## 7. Iklan
 
-Aplikasi ini menampilkan iklan yang disediakan oleh Google AdMob, sebuah layanan Google. Iklan layar penuh dapat muncul saat Anda membuka aplikasi dan setelah aplikasi membaca beberapa halaman partitur untuk Anda, tetapi tidak pada layar tempat Anda membaca dan memainkan partitur. Partitur, foto, dan judul lagu Anda tidak pernah diberikan kepada Google.
+Aplikasi ini menampilkan iklan yang disediakan oleh Google AdMob, sebuah layanan Google. Iklan layar penuh dapat muncul saat Anda membuka aplikasi, sesekali saat Anda kembali ke daftar partitur Anda, dan saat Anda meminta aplikasi membaca halaman partitur, tetapi tidak pada layar tempat Anda membaca dan memainkan partitur. Anda juga dapat memilih untuk menonton satu iklan sampai selesai, dan sebagai gantinya aplikasi membaca lebih banyak halaman untuk Anda secara gratis dan sebagian iklan tidak muncul selama beberapa jam. Aplikasi menghitung, hanya di perangkat Anda, berapa halaman yang telah dibacanya untuk Anda hari ini, berapa halaman yang akan dibacanya secara gratis, dan kapan iklan terakhir ditampilkan; hitungan ini tidak dikirim ke mana pun. Partitur, foto, dan judul lagu Anda tidak pernah diberikan kepada Google.
 
 Untuk menampilkan dan menghitung iklan, serta untuk mencegah penipuan, perangkat lunak Google di dalam aplikasi dapat mengumpulkan:
 
@@ -112,7 +114,7 @@ Selain itu, pengembang tidak menjual, menyewakan, atau membagikan data kepada si
 
 Server pengenalan mungkin berada di negara yang berbeda dari negara Anda. Anda dapat menanyakan kepada pengembang di mana server berada saat ini.
 
-ChoirNote digunakan di seluruh dunia. Saat Anda menambahkan partitur, foto Anda dikirim ke server untuk dibaca dan langsung dihapus di sana sesudahnya. Negara tempat server berada mungkin memiliki aturan perlindungan data yang berbeda dari negara Anda. Karena foto tidak disimpan dan tidak ada profil pribadi yang dibuat, pengembang meyakini bahwa risikonya kecil. Jika Anda tidak ingin foto keluar dari negara Anda, jangan menambahkan partitur melalui foto; Pustaka dan lagu yang sudah ada di perangkat Anda dapat digunakan tanpa server.
+ChoirNote digunakan di seluruh dunia. Saat Anda menambahkan partitur, foto Anda dikirim ke server untuk diperiksa dan dibaca, dan setiap kali langsung dihapus di sana sesudahnya. Negara tempat server berada mungkin memiliki aturan perlindungan data yang berbeda dari negara Anda. Karena foto tidak disimpan dan tidak ada profil pribadi yang dibuat, pengembang meyakini bahwa risikonya kecil. Jika Anda tidak ingin foto keluar dari negara Anda, jangan menambahkan partitur melalui foto; Pustaka dan lagu yang sudah ada di perangkat Anda dapat digunakan tanpa server.
 
 ## 10. Apa yang tidak dikumpulkan
 
@@ -134,7 +136,7 @@ File lagu, file suara, video, dan file cadangan hanya keluar dari aplikasi saat 
 ## 13. Berapa lama data disimpan
 
 - **Di perangkat Anda:** sampai Anda menghapus lagu, menghapus data aplikasi, atau mencopot pemasangan aplikasi. File di folder Download dan file cadangan tetap ada sampai Anda sendiri menghapusnya.
-- **Foto di server:** hanya selama foto sedang dibaca.
+- **Foto di server:** hanya selama foto sedang dibaca atau diperiksa.
 - **Rincian teknis permintaan:** sekitar satu jam, hanya di memori kerja; lihat bagian 5.
 - **Email:** lihat bagian 6.
 - **Laporan kesalahan:** disimpan oleh Google selama 90 hari; lihat bagian 5.

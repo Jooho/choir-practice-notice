@@ -1,6 +1,6 @@
 # Privacybeleid
 
-Versie 7 — geldig vanaf 11 december 2026
+Versie 9 — geldig vanaf 13 december 2026
 
 > Dit document is door de ontwikkelaar geschreven met behulp van openlijk gelicentieerde beleidsteksten. Het is niet door een jurist gecontroleerd.
 
@@ -8,7 +8,7 @@ Versie 7 — geldig vanaf 11 december 2026
 
 ## 1. Korte versie
 
-ChoirNote heeft geen accounts en verzamelt geen persoonlijk profiel. Je partituren blijven op je apparaat. Een foto, of een pagina van een pdf, verlaat je apparaat alleen om te worden gelezen door de herkenningsserver, die hem verwijdert zodra hij heeft geantwoord. De herkenningsserver wordt beheerd door de ontwikkelaar. De app toont advertenties die door Google worden geleverd, en Google verzamelt daarvoor enige informatie van je apparaat (artikel 7). Als de app tegen een fout aanloopt, wordt via Google een kort foutrapport naar de ontwikkelaar gestuurd, zonder je partituren of foto's (artikel 5). De ontwikkelaar voert zelf geen analyses uit en verkoopt je gegevens niet.
+ChoirNote heeft geen accounts en verzamelt geen persoonlijk profiel. Je partituren blijven op je apparaat. Een foto, of een pagina van een pdf, verlaat je apparaat alleen om te worden gelezen of gecontroleerd door de herkenningsserver, die hem verwijdert zodra hij heeft geantwoord. Om te controleren of er twee liederen door elkaar op één foto staan, wordt de foto direct nadat je hem hebt toegevoegd naar de server gestuurd. Foto's worden niet bewaard. De herkenningsserver wordt beheerd door de ontwikkelaar. De app toont advertenties die door Google worden geleverd, en Google verzamelt daarvoor enige informatie van je apparaat (artikel 7). Als de app tegen een fout aanloopt, wordt via Google een kort foutrapport naar de ontwikkelaar gestuurd, zonder je partituren of foto's (artikel 5). De ontwikkelaar voert zelf geen analyses uit en verkoopt je gegevens niet.
 
 ## 2. Wie verantwoordelijk is
 
@@ -32,13 +32,15 @@ Back-upbestanden worden alleen gemaakt als je erom vraagt en gaan alleen naar de
 
 ## 4. Wat er naar de herkenningsserver wordt gestuurd, en waarom
 
-Als je een partituur toevoegt, wordt elke foto, of elke pagina van een pdf die in een afbeelding is omgezet, via een versleutelde verbinding naar de herkenningsserver gestuurd. Het enige doel is om er noten en tekst voor je van te maken. Grote afbeeldingen worden eerst verkleind. Een afbeelding die al klein is, wordt verstuurd zoals ze is. Daardoor gaan gegevens die je telefoon of camera in het bestand heeft opgeslagen mee, zoals de datum, het apparaatmodel of, als je camera die vastlegt, de plaats; de server leest en bewaart die niet.
+Als je een partituur toevoegt, wordt elke foto, of elke pagina van een pdf die in een afbeelding is omgezet, via een versleutelde verbinding naar de herkenningsserver gestuurd. Het doel is om er noten en tekst voor je van te maken, en om te controleren of er een tweede lied op een foto staat (zie hieronder). Grote afbeeldingen worden eerst verkleind. Een afbeelding die al klein is, wordt verstuurd zoals ze is. Daardoor gaan gegevens die je telefoon of camera in het bestand heeft opgeslagen mee, zoals de datum, het apparaatmodel of, als je camera die vastlegt, de plaats; de server leest en bewaart die niet.
+
+Om te controleren of er twee liederen door elkaar op één foto staan, wordt elke foto direct nadat je hem hebt toegevoegd (een paar seconden later) naar de server gestuurd, voordat je vraagt om hem te lezen, en ook als je dat daarna niet doet. De server zoekt alleen waar op de pagina de koppen van liederen staan, zoals een liednummer en een titel, antwoordt en verwijdert de foto meteen. Foto's worden niet bewaard.
 
 Bij een pdf wordt ook de tekst die op de pagina's is gedrukt verstuurd, zoals de titel, de liedtekst en de namen van de componist en de tekstschrijver, omdat die de server helpt de tekst juist te lezen.
 
 Behalve dit en de eigen toegangscode van de app wordt er niets verstuurd: geen naam, geen account en geen contactgegevens. De server:
 
-- bewaart de foto alleen zolang hij wordt gelezen en verwijdert hem daarna,
+- bewaart de foto alleen zolang hij wordt gelezen of gecontroleerd en verwijdert hem daarna,
 - stuurt de herkende noten en liedteksten terug naar de app,
 - bewaart geen kopie van de foto of van het resultaat,
 - gebruikt je foto's niet om AI-systemen te trainen.
@@ -75,7 +77,7 @@ De inhoud van een auteursrechtmelding kan worden doorgegeven aan de bron van het
 
 ## 7. Advertenties
 
-De app toont advertenties die worden geleverd door Google AdMob, een dienst van Google. Een advertentie over het hele scherm kan verschijnen wanneer je de app opent en nadat de app meerdere pagina's bladmuziek voor je heeft gelezen, niet op het scherm waar je een partituur leest en afspeelt. Je partituren, foto's en liedtitels worden nooit aan Google gegeven.
+De app toont advertenties die worden geleverd door Google AdMob, een dienst van Google. Een advertentie over het hele scherm kan verschijnen wanneer je de app opent, af en toe wanneer je terugkomt bij je lijst met partituren, en wanneer je de app vraagt pagina's bladmuziek te lezen, niet op het scherm waar je een partituur leest en afspeelt. Je kunt er ook voor kiezen één advertentie tot het einde te bekijken; daarvoor leest de app gratis meer pagina's voor je en verschijnen sommige advertenties enkele uren niet. De app telt alleen op je eigen apparaat hoeveel pagina's hij vandaag voor je heeft gelezen, hoeveel hij er gratis zal lezen en wanneer er voor het laatst een advertentie is getoond; deze tellingen worden nergens naartoe gestuurd. Je partituren, foto's en liedtitels worden nooit aan Google gegeven.
 
 Om advertenties te tonen en te tellen, en om fraude te voorkomen, kan de software van Google in de app het volgende verzamelen:
 
@@ -112,7 +114,7 @@ Verder verkoopt, verhuurt of deelt de ontwikkelaar geen gegevens met wie dan ook
 
 De herkenningsserver kan in een ander land staan dan het jouwe. Je kunt de ontwikkelaar vragen waar hij op dit moment staat.
 
-ChoirNote wordt over de hele wereld gebruikt. Als je een partituur toevoegt, gaat je foto naar de server om te worden gelezen en wordt hij daar direct daarna verwijderd. Het land waar de server staat, kan andere regels voor gegevensbescherming hebben dan het jouwe. Omdat de foto niet wordt bewaard en er geen persoonlijk profiel wordt gemaakt, vindt de ontwikkelaar het risico klein. Als je niet wilt dat een foto je land verlaat, voeg dan geen partituren toe via een foto; de bibliotheek en liederen die al op je apparaat staan, werken zonder de server.
+ChoirNote wordt over de hele wereld gebruikt. Als je een partituur toevoegt, gaat je foto naar de server om te worden gecontroleerd en gelezen en wordt hij daar elke keer direct daarna verwijderd. Het land waar de server staat, kan andere regels voor gegevensbescherming hebben dan het jouwe. Omdat de foto niet wordt bewaard en er geen persoonlijk profiel wordt gemaakt, vindt de ontwikkelaar het risico klein. Als je niet wilt dat een foto je land verlaat, voeg dan geen partituren toe via een foto; de bibliotheek en liederen die al op je apparaat staan, werken zonder de server.
 
 ## 10. Wat er niet wordt verzameld
 
@@ -134,7 +136,7 @@ Liedbestanden, geluidsbestanden, video's en back-upbestanden verlaten de app all
 ## 13. Hoe lang gegevens worden bewaard
 
 - **Op je apparaat:** totdat je het lied verwijdert, de gegevens van de app wist of de app verwijdert. Bestanden in de map Download en back-upbestanden blijven bestaan totdat je ze zelf verwijdert.
-- **Foto's op de server:** alleen zolang ze worden gelezen.
+- **Foto's op de server:** alleen zolang ze worden gelezen of gecontroleerd.
 - **Technische gegevens van een verzoek:** ongeveer een uur, alleen in het werkgeheugen; zie artikel 5.
 - **E-mail:** zie artikel 6.
 - **Foutrapporten:** 90 dagen bewaard door Google; zie artikel 5.

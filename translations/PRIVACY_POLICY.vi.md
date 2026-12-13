@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư
 
-Phiên bản 7 — có hiệu lực từ ngày 11 tháng 12 năm 2026
+Phiên bản 9 — có hiệu lực từ ngày 13 tháng 12 năm 2026
 
 > Tài liệu này do nhà phát triển soạn, có tham khảo các chính sách được cấp phép mở. Tài liệu chưa được luật sư xem xét.
 
@@ -8,7 +8,7 @@ Phiên bản 7 — có hiệu lực từ ngày 11 tháng 12 năm 2026
 
 ## 1. Tóm tắt
 
-ChoirNote không có tài khoản và không thu thập hồ sơ cá nhân nào. Bản nhạc của bạn được giữ trên thiết bị của bạn. Một ảnh chụp, hoặc một trang PDF, chỉ rời khỏi thiết bị của bạn để được máy chủ nhận dạng đọc, và máy chủ xóa nó ngay sau khi đã trả kết quả. Máy chủ nhận dạng do nhà phát triển vận hành. Ứng dụng hiển thị quảng cáo do Google cung cấp, và để làm việc đó Google thu thập một số thông tin từ thiết bị của bạn (mục 7). Nếu ứng dụng gặp lỗi, một báo cáo lỗi ngắn, không kèm bản nhạc hay ảnh chụp của bạn, sẽ được gửi tới nhà phát triển thông qua Google (mục 5). Nhà phát triển không tự chạy công cụ phân tích nào và không bán dữ liệu của bạn.
+ChoirNote không có tài khoản và không thu thập hồ sơ cá nhân nào. Bản nhạc của bạn được giữ trên thiết bị của bạn. Một ảnh chụp, hoặc một trang PDF, chỉ rời khỏi thiết bị của bạn để được máy chủ nhận dạng đọc hoặc kiểm tra, và máy chủ xóa nó ngay sau khi đã trả kết quả. Để kiểm tra xem một ảnh có lẫn hai bài hát hay không, ảnh được gửi đến máy chủ ngay sau khi bạn thêm vào. Ảnh không được lưu lại. Máy chủ nhận dạng do nhà phát triển vận hành. Ứng dụng hiển thị quảng cáo do Google cung cấp, và để làm việc đó Google thu thập một số thông tin từ thiết bị của bạn (mục 7). Nếu ứng dụng gặp lỗi, một báo cáo lỗi ngắn, không kèm bản nhạc hay ảnh chụp của bạn, sẽ được gửi tới nhà phát triển thông qua Google (mục 5). Nhà phát triển không tự chạy công cụ phân tích nào và không bán dữ liệu của bạn.
 
 ## 2. Ai chịu trách nhiệm
 
@@ -32,13 +32,15 @@ Tệp sao lưu chỉ được tạo khi bạn yêu cầu và chỉ đi đến n�
 
 ## 4. Những gì được gửi đến máy chủ nhận dạng, và vì sao
 
-Khi bạn thêm một bản nhạc, mỗi ảnh chụp, hoặc mỗi trang PDF đã được chuyển thành hình ảnh, được gửi qua kết nối mã hóa đến máy chủ nhận dạng. Mục đích duy nhất là chuyển nó thành nốt nhạc và lời bài hát cho bạn. Hình ảnh lớn được thu nhỏ trước. Hình ảnh vốn đã nhỏ được gửi nguyên trạng, vì vậy các thông tin mà điện thoại hoặc máy ảnh của bạn lưu bên trong tệp, chẳng hạn như ngày chụp, đời máy hoặc, nếu máy ảnh của bạn có ghi lại, địa điểm chụp, cũng được gửi theo; máy chủ không đọc và không giữ những thông tin đó.
+Khi bạn thêm một bản nhạc, mỗi ảnh chụp, hoặc mỗi trang PDF đã được chuyển thành hình ảnh, được gửi qua kết nối mã hóa đến máy chủ nhận dạng. Mục đích là chuyển nó thành nốt nhạc và lời bài hát cho bạn, và kiểm tra xem ảnh có chứa bài hát thứ hai hay không (xem bên dưới). Hình ảnh lớn được thu nhỏ trước. Hình ảnh vốn đã nhỏ được gửi nguyên trạng, vì vậy các thông tin mà điện thoại hoặc máy ảnh của bạn lưu bên trong tệp, chẳng hạn như ngày chụp, đời máy hoặc, nếu máy ảnh của bạn có ghi lại, địa điểm chụp, cũng được gửi theo; máy chủ không đọc và không giữ những thông tin đó.
+
+Để kiểm tra xem một ảnh có lẫn hai bài hát hay không, mỗi ảnh được gửi đến máy chủ ngay sau khi bạn thêm vào (vài giây sau), trước khi bạn yêu cầu đọc, và ngay cả khi sau đó bạn không yêu cầu. Máy chủ chỉ tìm xem tiêu đề bài hát, như số thánh ca và tên bài, nằm ở đâu trên trang, trả kết quả và xóa ảnh ngay lập tức. Ảnh không được lưu lại.
 
 Với tệp PDF, phần chữ in trên các trang, chẳng hạn như tựa đề, lời bài hát và tên nhạc sĩ và người viết lời, cũng được gửi đi, vì điều đó giúp máy chủ đọc lời bài hát chính xác hơn.
 
 Ngoài những thứ đó và mã truy cập riêng của ứng dụng, không có gì khác được gửi đi: không có tên, tài khoản hay thông tin liên lạc. Máy chủ:
 
-- chỉ giữ ảnh trong lúc đang đọc, sau đó xóa đi,
+- chỉ giữ ảnh trong lúc đang đọc hoặc kiểm tra, sau đó xóa đi,
 - trả các nốt nhạc và lời bài hát đã nhận dạng về cho ứng dụng,
 - không giữ bản sao nào của ảnh hay của kết quả,
 - không dùng ảnh của bạn để huấn luyện các hệ thống AI.
@@ -75,7 +77,7 @@ Nội dung chính của một báo cáo bản quyền có thể được chuyể
 
 ## 7. Quảng cáo
 
-Ứng dụng hiển thị quảng cáo do Google AdMob, một dịch vụ của Google, cung cấp. Quảng cáo toàn màn hình có thể xuất hiện khi bạn mở ứng dụng và sau khi ứng dụng đã đọc giúp bạn vài trang bản nhạc, nhưng không xuất hiện trên màn hình nơi bạn đọc và phát bản nhạc. Bản nhạc, ảnh chụp và tên bài hát của bạn không bao giờ được đưa cho Google.
+Ứng dụng hiển thị quảng cáo do Google AdMob, một dịch vụ của Google, cung cấp. Quảng cáo toàn màn hình có thể xuất hiện khi bạn mở ứng dụng, thỉnh thoảng khi bạn quay lại danh sách bản nhạc của mình, và khi bạn yêu cầu ứng dụng đọc các trang bản nhạc, nhưng không xuất hiện trên màn hình nơi bạn đọc và phát bản nhạc. Bạn cũng có thể chọn xem hết một quảng cáo; đổi lại, ứng dụng đọc thêm trang miễn phí cho bạn và một số quảng cáo sẽ không xuất hiện trong vài giờ. Ứng dụng chỉ đếm ngay trên thiết bị của bạn số trang đã đọc giúp bạn trong hôm nay, số trang sẽ đọc miễn phí và thời điểm quảng cáo được hiển thị lần gần nhất; các số liệu này không được gửi đi đâu cả. Bản nhạc, ảnh chụp và tên bài hát của bạn không bao giờ được đưa cho Google.
 
 Để hiển thị và đếm quảng cáo, và để ngăn chặn gian lận, phần mềm của Google bên trong ứng dụng có thể thu thập:
 
@@ -112,7 +114,7 @@ Ngoài những bên trên, nhà phát triển không bán, cho thuê hay chia s�
 
 Máy chủ nhận dạng có thể đặt ở một quốc gia khác với quốc gia của bạn. Bạn có thể hỏi nhà phát triển xem hiện máy chủ đang đặt ở đâu.
 
-ChoirNote được sử dụng trên khắp thế giới. Khi bạn thêm một bản nhạc, ảnh của bạn được gửi đến máy chủ để đọc và bị xóa ở đó ngay sau đó. Quốc gia nơi đặt máy chủ có thể có quy định bảo vệ dữ liệu khác với quốc gia của bạn. Vì ảnh không được giữ lại và không có hồ sơ cá nhân nào được tạo ra, nhà phát triển cho rằng rủi ro là nhỏ. Nếu bạn không muốn ảnh rời khỏi quốc gia của mình, đừng thêm bản nhạc bằng ảnh chụp; Thư viện và các bài hát đã có trên thiết bị của bạn vẫn hoạt động mà không cần máy chủ.
+ChoirNote được sử dụng trên khắp thế giới. Khi bạn thêm một bản nhạc, ảnh của bạn được gửi đến máy chủ để kiểm tra và đọc, và mỗi lần đều bị xóa ở đó ngay sau đó. Quốc gia nơi đặt máy chủ có thể có quy định bảo vệ dữ liệu khác với quốc gia của bạn. Vì ảnh không được giữ lại và không có hồ sơ cá nhân nào được tạo ra, nhà phát triển cho rằng rủi ro là nhỏ. Nếu bạn không muốn ảnh rời khỏi quốc gia của mình, đừng thêm bản nhạc bằng ảnh chụp; Thư viện và các bài hát đã có trên thiết bị của bạn vẫn hoạt động mà không cần máy chủ.
 
 ## 10. Những gì không được thu thập
 
@@ -134,7 +136,7 @@ Tệp bài hát, tệp âm thanh, video và tệp sao lưu chỉ rời khỏi �
 ## 13. Thời gian lưu giữ
 
 - **Trên thiết bị của bạn:** cho đến khi bạn xóa bài hát, xóa dữ liệu của ứng dụng hoặc gỡ cài đặt ứng dụng. Các tệp trong thư mục Download và các tệp sao lưu vẫn còn cho đến khi chính bạn xóa chúng.
-- **Ảnh trên máy chủ:** chỉ trong khoảnh khắc ảnh đang được đọc.
+- **Ảnh trên máy chủ:** chỉ trong khoảnh khắc ảnh đang được đọc hoặc kiểm tra.
 - **Chi tiết kỹ thuật của một yêu cầu:** khoảng một giờ, chỉ trong bộ nhớ làm việc; xem mục 5.
 - **Email:** xem mục 6.
 - **Báo cáo lỗi:** do Google giữ trong 90 ngày; xem mục 5.

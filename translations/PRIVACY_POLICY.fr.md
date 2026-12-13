@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-Version 7 — en vigueur à compter du 11 décembre 2026
+Version 9 — en vigueur à compter du 13 décembre 2026
 
 > Ce document a été rédigé par le développeur en s'inspirant de politiques sous licence libre. Il n'a pas été relu par un avocat.
 
@@ -8,7 +8,7 @@ Version 7 — en vigueur à compter du 11 décembre 2026
 
 ## 1. En bref
 
-ChoirNote n'utilise pas de comptes et ne constitue aucun profil personnel. Vos partitions restent sur votre appareil. Une photo, ou une page d'un PDF, ne quitte votre appareil que pour être lue par le serveur de reconnaissance, qui la supprime dès qu'il a répondu. Le serveur de reconnaissance est exploité par le développeur. L'application affiche de la publicité fournie par Google, et Google collecte pour cela certaines informations sur votre appareil (section 7). Si l'application rencontre une erreur, un court rapport d'erreur, sans vos partitions ni vos photos, est envoyé au développeur par l'intermédiaire de Google (section 5). Le développeur n'utilise aucun outil de mesure d'audience qui lui soit propre et ne vend pas vos données.
+ChoirNote n'utilise pas de comptes et ne constitue aucun profil personnel. Vos partitions restent sur votre appareil. Une photo, ou une page d'un PDF, ne quitte votre appareil que pour être lue ou vérifiée par le serveur de reconnaissance, qui la supprime dès qu'il a répondu. Pour vérifier si deux chants sont mélangés sur une même photo, la photo est envoyée au serveur juste après que vous l'avez ajoutée. Les photos ne sont pas conservées. Le serveur de reconnaissance est exploité par le développeur. L'application affiche de la publicité fournie par Google, et Google collecte pour cela certaines informations sur votre appareil (section 7). Si l'application rencontre une erreur, un court rapport d'erreur, sans vos partitions ni vos photos, est envoyé au développeur par l'intermédiaire de Google (section 5). Le développeur n'utilise aucun outil de mesure d'audience qui lui soit propre et ne vend pas vos données.
 
 ## 2. Qui est responsable
 
@@ -32,13 +32,15 @@ Les fichiers de sauvegarde ne sont créés que lorsque vous en demandez un, et n
 
 ## 4. Ce qui est envoyé au serveur de reconnaissance, et pourquoi
 
-Lorsque vous ajoutez une partition, chaque photo, ou chaque page d'un PDF transformée en image, est envoyée au serveur de reconnaissance par une connexion chiffrée. Le seul but est de la transformer pour vous en notes et en paroles. Les grandes images sont d'abord réduites. Une image déjà petite est envoyée telle quelle, si bien que les détails que votre téléphone ou votre appareil photo a enregistrés dans le fichier, comme la date, le modèle de l'appareil ou, si votre appareil photo l'enregistre, le lieu, sont envoyés avec elle ; le serveur ne les lit pas et ne les conserve pas.
+Lorsque vous ajoutez une partition, chaque photo, ou chaque page d'un PDF transformée en image, est envoyée au serveur de reconnaissance par une connexion chiffrée. Le but est de la transformer pour vous en notes et en paroles, et de vérifier si une photo contient un second chant (voir ci-dessous). Les grandes images sont d'abord réduites. Une image déjà petite est envoyée telle quelle, si bien que les détails que votre téléphone ou votre appareil photo a enregistrés dans le fichier, comme la date, le modèle de l'appareil ou, si votre appareil photo l'enregistre, le lieu, sont envoyés avec elle ; le serveur ne les lit pas et ne les conserve pas.
+
+Pour vérifier si deux chants sont mélangés sur une même photo, chaque photo est envoyée au serveur juste après que vous l'avez ajoutée (quelques secondes plus tard), avant que vous demandiez sa lecture, et même si vous ne la demandez pas ensuite. Le serveur cherche seulement où se trouvent sur la page les titres des chants, comme le numéro du cantique et le titre, répond, puis supprime aussitôt la photo. Les photos ne sont pas conservées.
 
 Pour un PDF, le texte imprimé sur ses pages, comme le titre, les paroles et les noms du compositeur et de l'auteur, est également envoyé, car il aide le serveur à lire correctement les paroles.
 
 En dehors de cela et du code d'accès propre à l'application, rien n'est envoyé : ni nom, ni compte, ni coordonnées. Le serveur :
 
-- ne conserve la photo que pendant sa lecture, puis la supprime,
+- ne conserve la photo que pendant sa lecture ou sa vérification, puis la supprime,
 - renvoie à l'application les notes et les paroles reconnues,
 - ne garde aucune copie de la photo ni du résultat,
 - n'utilise pas vos photos pour entraîner des systèmes d'intelligence artificielle.
@@ -75,7 +77,7 @@ Le contenu d'un signalement de droit d'auteur peut être transmis à la source d
 
 ## 7. Publicité
 
-L'application affiche des publicités fournies par Google AdMob, un service de Google. Une publicité en plein écran peut apparaître à l'ouverture de l'application et après que l'application a lu pour vous plusieurs pages de partition, mais pas sur l'écran où vous lisez et écoutez une partition. Vos partitions, vos photos et les titres de vos chants ne sont jamais communiqués à Google.
+L'application affiche des publicités fournies par Google AdMob, un service de Google. Une publicité en plein écran peut apparaître à l'ouverture de l'application, de temps en temps lorsque vous revenez à votre liste de partitions, et lorsque vous demandez à l'application de lire des pages de partition, mais pas sur l'écran où vous lisez et écoutez une partition. Vous pouvez aussi choisir de regarder une publicité jusqu'au bout, en échange de quoi l'application lit gratuitement d'autres pages pour vous et certaines publicités n'apparaissent pas pendant quelques heures. L'application compte, sur votre appareil uniquement, le nombre de pages qu'elle a lues pour vous aujourd'hui, le nombre de pages qu'elle lira gratuitement et le moment où une publicité a été affichée pour la dernière fois ; ces décomptes ne sont envoyés nulle part. Vos partitions, vos photos et les titres de vos chants ne sont jamais communiqués à Google.
 
 Pour afficher et compter les publicités, et pour prévenir la fraude, le logiciel de Google intégré à l'application peut collecter :
 
@@ -112,7 +114,7 @@ En dehors de cela, le développeur ne vend, ne loue et ne partage de données av
 
 Le serveur de reconnaissance peut se trouver dans un autre pays que le vôtre. Vous pouvez demander au développeur où il se trouve actuellement.
 
-ChoirNote est utilisé dans le monde entier. Lorsque vous ajoutez une partition, votre photo est envoyée au serveur pour être lue, et elle y est supprimée juste après. Le pays où se trouve le serveur peut avoir des règles de protection des données différentes de celles de votre pays. Comme la photo n'est pas conservée et qu'aucun profil personnel n'est constitué, le développeur estime que le risque est faible. Si vous ne voulez pas qu'une photo quitte votre pays, n'ajoutez pas de partitions par photo ; la Bibliothèque et les chants déjà présents sur votre appareil fonctionnent sans le serveur.
+ChoirNote est utilisé dans le monde entier. Lorsque vous ajoutez une partition, votre photo est envoyée au serveur pour être vérifiée et lue, et elle y est supprimée juste après à chaque fois. Le pays où se trouve le serveur peut avoir des règles de protection des données différentes de celles de votre pays. Comme la photo n'est pas conservée et qu'aucun profil personnel n'est constitué, le développeur estime que le risque est faible. Si vous ne voulez pas qu'une photo quitte votre pays, n'ajoutez pas de partitions par photo ; la Bibliothèque et les chants déjà présents sur votre appareil fonctionnent sans le serveur.
 
 ## 10. Ce qui n'est pas collecté
 
@@ -134,7 +136,7 @@ Les fichiers de chants, les fichiers audio, les vidéos et les fichiers de sauve
 ## 13. Durée de conservation
 
 - **Sur votre appareil :** jusqu'à ce que vous supprimiez le chant, effaciez les données de l'application ou désinstalliez l'application. Les fichiers du dossier Download et les fichiers de sauvegarde restent jusqu'à ce que vous les supprimiez vous-même.
-- **Photos sur le serveur :** uniquement pendant le moment où elles sont lues.
+- **Photos sur le serveur :** uniquement pendant le moment où elles sont lues ou vérifiées.
 - **Détails techniques d'une demande :** environ une heure, uniquement en mémoire de travail ; voir la section 5.
 - **E-mail :** voir la section 6.
 - **Rapports d'erreur :** conservés par Google pendant 90 jours ; voir la section 5.

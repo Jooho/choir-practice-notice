@@ -1,6 +1,6 @@
 # Terms of Use
 
-Version 7 — effective 11 December 2026
+Version 9 — effective 13 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
@@ -46,7 +46,7 @@ The developer may refuse or limit the recognition server for anyone who breaks t
 
 Your scores, photos and edits stay yours. They are stored on your device. The developer does not claim to own them.
 
-To read a photo, the server has to receive it and process it. You give the developer permission to do only that: receive the photo, read it by software, and send the result back to your app. This permission ends when the photo is deleted, which happens as soon as the server has answered. The developer does not keep, publish or sell your photos and does not use them to train AI systems. Details are in the Privacy Policy.
+To read a photo, or to check right after you add it whether two songs are mixed in it, the server has to receive it and process it. You give the developer permission to do only that: receive the photo, read or check it by software, and send the result back to your app. This permission ends when the photo is deleted, which happens as soon as the server has answered. The developer does not keep, publish or sell your photos and does not use them to train AI systems. Details are in the Privacy Policy.
 
 You are responsible for what you import, make and share with the app.
 
@@ -54,7 +54,10 @@ You are responsible for what you import, make and share with the app.
 
 The app shows advertising, which pays for the app and its server. The advertisements are supplied by Google (AdMob), not chosen one by one by the developer.
 
-- A full-screen advertisement may appear when you open the app (at most once a day, and not on the day you first use the app) and after the app has read several pages of score for you. You can close it and carry on.
+- A full-screen advertisement may appear when you open the app (at most once a day, and not on the day you first use the app), now and then when you come back to your list of scores, and when you ask the app to read more pages of score than it will read free. You can close it and carry on.
+- Each advertisement you see lets the app read some pages of score for you free. The app says how many pages it will read free.
+- If you choose to watch one advertisement to its end, the app reads more pages free, and for some hours no advertisement appears when you open the app or now and then. The app says how many pages and for how long. This is offered only when such an advertisement is available. Free pages are not money, cannot be bought, sold or passed on, and are lost if the app or its data is removed.
+- The app reads a limited number of pages of score for you each day, at no cost. The developer may change these numbers.
 - Advertisements are not shown on the screen where you read and play a score.
 - The developer is not responsible for what an advertisement says or offers, or for the websites and apps it leads to. If you follow an advertisement, you deal with that advertiser, under their terms.
 - An advertisement is not a recommendation by the developer.

@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Version 7 — gültig ab 11. Dezember 2026
+Version 9 — gültig ab 13. Dezember 2026
 
 > Dieses Dokument wurde vom Entwickler in Anlehnung an frei lizenzierte Richtlinien verfasst. Es wurde nicht von einem Anwalt geprüft.
 
@@ -8,7 +8,7 @@ Version 7 — gültig ab 11. Dezember 2026
 
 ## 1. Kurzfassung
 
-ChoirNote hat keine Benutzerkonten und erstellt kein persönliches Profil. Deine Noten bleiben auf deinem Gerät. Ein Foto oder eine Seite einer PDF-Datei verlässt dein Gerät nur, um vom Erkennungsserver gelesen zu werden, und dieser löscht es, sobald er geantwortet hat. Der Erkennungsserver wird vom Entwickler betrieben. Die App zeigt Werbung, die von Google geliefert wird, und Google erhebt dafür einige Informationen von deinem Gerät (Abschnitt 7). Wenn in der App ein Fehler auftritt, wird ein kurzer Fehlerbericht ohne deine Noten oder Fotos über Google an den Entwickler gesendet (Abschnitt 5). Der Entwickler betreibt keine eigenen Analysen und verkauft deine Daten nicht.
+ChoirNote hat keine Benutzerkonten und erstellt kein persönliches Profil. Deine Noten bleiben auf deinem Gerät. Ein Foto oder eine Seite einer PDF-Datei verlässt dein Gerät nur, um vom Erkennungsserver gelesen oder geprüft zu werden, und dieser löscht es, sobald er geantwortet hat. Um zu prüfen, ob auf einem Foto zwei Lieder gemischt sind, wird das Foto gleich nach dem Hinzufügen an den Server gesendet. Fotos werden nicht gespeichert. Der Erkennungsserver wird vom Entwickler betrieben. Die App zeigt Werbung, die von Google geliefert wird, und Google erhebt dafür einige Informationen von deinem Gerät (Abschnitt 7). Wenn in der App ein Fehler auftritt, wird ein kurzer Fehlerbericht ohne deine Noten oder Fotos über Google an den Entwickler gesendet (Abschnitt 5). Der Entwickler betreibt keine eigenen Analysen und verkauft deine Daten nicht.
 
 ## 2. Wer verantwortlich ist
 
@@ -32,13 +32,15 @@ Sicherungsdateien werden nur erstellt, wenn du eine anforderst, und gelangen nur
 
 ## 4. Was an den Erkennungsserver gesendet wird und warum
 
-Wenn du Noten hinzufügst, wird jedes Foto oder jede Seite einer PDF-Datei, die in ein Bild umgewandelt wurde, über eine verschlüsselte Verbindung an den Erkennungsserver gesendet. Der einzige Zweck ist, daraus Noten und Text für dich zu machen. Große Bilder werden vorher verkleinert. Ein Bild, das schon klein ist, wird unverändert gesendet. Daher werden Angaben, die dein Handy oder deine Kamera in der Datei gespeichert hat, zum Beispiel das Datum, das Gerätemodell oder, wenn deine Kamera ihn aufzeichnet, der Ort, mitgesendet; der Server liest und speichert diese Angaben nicht.
+Wenn du Noten hinzufügst, wird jedes Foto oder jede Seite einer PDF-Datei, die in ein Bild umgewandelt wurde, über eine verschlüsselte Verbindung an den Erkennungsserver gesendet. Der Zweck ist, daraus Noten und Text für dich zu machen und ein Foto auf ein zweites Lied zu prüfen (siehe unten). Große Bilder werden vorher verkleinert. Ein Bild, das schon klein ist, wird unverändert gesendet. Daher werden Angaben, die dein Handy oder deine Kamera in der Datei gespeichert hat, zum Beispiel das Datum, das Gerätemodell oder, wenn deine Kamera ihn aufzeichnet, der Ort, mitgesendet; der Server liest und speichert diese Angaben nicht.
+
+Um zu prüfen, ob auf einem Foto zwei Lieder gemischt sind, wird jedes Foto gleich nach dem Hinzufügen (einige Sekunden später) an den Server gesendet, bevor du es lesen lässt, und auch dann, wenn du es danach nicht lesen lässt. Der Server sucht nur, wo auf der Seite Liedüberschriften wie eine Liednummer und ein Titel stehen, antwortet und löscht das Foto sofort. Fotos werden nicht gespeichert.
 
 Bei einer PDF-Datei wird auch der auf ihren Seiten gedruckte Text gesendet, zum Beispiel der Titel, der Liedtext und die Namen des Komponisten und des Textdichters, weil er dem Server hilft, den Text richtig zu lesen.
 
 Abgesehen davon und vom eigenen Zugangscode der App wird nichts gesendet: kein Name, kein Konto und keine Kontaktdaten. Der Server:
 
-- behält das Foto nur, solange es gelesen wird, und löscht es dann,
+- behält das Foto nur, solange es gelesen oder geprüft wird, und löscht es dann,
 - sendet die erkannten Noten und Liedtexte an die App zurück,
 - behält keine Kopie des Fotos oder des Ergebnisses,
 - verwendet deine Fotos nicht zum Trainieren von KI-Systemen.
@@ -75,7 +77,7 @@ Der Inhalt einer Urheberrechtsmeldung kann an die Quelle des Materials weitergeg
 
 ## 7. Werbung
 
-Die App zeigt Werbung, die von Google AdMob geliefert wird, einem Dienst von Google. Eine Werbung im Vollbild kann erscheinen, wenn du die App öffnest und nachdem die App mehrere Notenseiten für dich gelesen hat, nicht aber auf dem Bildschirm, auf dem du Noten liest und abspielst. Deine Noten, Fotos und Liedtitel werden niemals an Google gegeben.
+Die App zeigt Werbung, die von Google AdMob geliefert wird, einem Dienst von Google. Eine Werbung im Vollbild kann erscheinen, wenn du die App öffnest, hin und wieder, wenn du zu deiner Notenliste zurückkehrst, und wenn du die App Notenseiten lesen lässt, nicht aber auf dem Bildschirm, auf dem du Noten liest und abspielst. Du kannst dir auch freiwillig eine Werbung bis zum Ende ansehen; dafür liest die App weitere Seiten kostenlos für dich, und manche Werbung erscheint einige Stunden lang nicht. Die App zählt allein auf deinem Gerät, wie viele Seiten sie heute für dich gelesen hat, wie viele sie kostenlos lesen wird und wann zuletzt eine Werbung gezeigt wurde; diese Zählungen werden nirgendwohin gesendet. Deine Noten, Fotos und Liedtitel werden niemals an Google gegeben.
 
 Um Werbung anzuzeigen und zu zählen und um Betrug zu verhindern, kann die Software von Google in der App Folgendes erheben:
 
@@ -112,7 +114,7 @@ Abgesehen davon verkauft, vermietet oder teilt der Entwickler keine Daten mit an
 
 Der Erkennungsserver kann sich in einem anderen Land befinden als du. Du kannst den Entwickler fragen, wo er sich gerade befindet.
 
-ChoirNote wird auf der ganzen Welt verwendet. Wenn du Noten hinzufügst, gelangt dein Foto zum Server, um gelesen zu werden, und wird dort gleich danach gelöscht. In dem Land, in dem sich der Server befindet, können andere Datenschutzregeln gelten als in deinem Land. Da das Foto nicht aufbewahrt und kein persönliches Profil erstellt wird, hält der Entwickler das Risiko für gering. Wenn du nicht möchtest, dass ein Foto dein Land verlässt, füge keine Noten per Foto hinzu; die Bibliothek und Lieder, die schon auf deinem Gerät sind, funktionieren ohne den Server.
+ChoirNote wird auf der ganzen Welt verwendet. Wenn du Noten hinzufügst, gelangt dein Foto zum Server, um geprüft und gelesen zu werden, und wird dort jedes Mal gleich danach gelöscht. In dem Land, in dem sich der Server befindet, können andere Datenschutzregeln gelten als in deinem Land. Da das Foto nicht aufbewahrt und kein persönliches Profil erstellt wird, hält der Entwickler das Risiko für gering. Wenn du nicht möchtest, dass ein Foto dein Land verlässt, füge keine Noten per Foto hinzu; die Bibliothek und Lieder, die schon auf deinem Gerät sind, funktionieren ohne den Server.
 
 ## 10. Was nicht erhoben wird
 
@@ -134,7 +136,7 @@ Lieddateien, Tondateien, Videos und Sicherungsdateien verlassen die App nur, wen
 ## 13. Wie lange Daten aufbewahrt werden
 
 - **Auf deinem Gerät:** bis du das Lied löschst, die Daten der App löschst oder die App deinstallierst. Dateien im Ordner „Download“ und Sicherungsdateien bleiben, bis du sie selbst löschst.
-- **Fotos auf dem Server:** nur für den Moment, in dem sie gelesen werden.
+- **Fotos auf dem Server:** nur für den Moment, in dem sie gelesen oder geprüft werden.
 - **Technische Angaben einer Anfrage:** etwa eine Stunde, nur im Arbeitsspeicher; siehe Abschnitt 5.
 - **E-Mail:** siehe Abschnitt 6.
 - **Fehlerberichte:** werden von Google 90 Tage lang aufbewahrt; siehe Abschnitt 5.
