@@ -22,6 +22,8 @@ Video and sound encoding (H.264, AAC, Opus) is done by the encoders built into t
 
 ## In the recognition server
 
+The recognition server's source code is published under the AGPL-3.0 at https://github.com/Jooho/choir-notes-server
+
 - **homr** (optical music recognition, including its model weights) — AGPL-3.0 — https://github.com/liebharc/homr — the server's reading program is built on homr.
 - **music21** (reading MusicXML) — BSD-3-Clause — https://github.com/cuthbertLab/music21
 - **RapidOCR** and the PP-OCR text models (reading lyrics) — Apache-2.0 — https://github.com/RapidAI/RapidOCR
