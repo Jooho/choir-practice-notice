@@ -1,6 +1,6 @@
 # Kebijakan Privasi
 
-Versi 9 — berlaku mulai 13 Desember 2026
+Versi 11 — berlaku mulai 15 Desember 2026
 
 > Dokumen ini ditulis oleh pengembang dengan mengacu pada kebijakan-kebijakan berlisensi terbuka. Dokumen ini belum diperiksa oleh pengacara.
 
@@ -21,6 +21,7 @@ Kontak: jay.lee.public@gmail.com
 - Lagu yang dihasilkan dari foto Anda, dan koreksi Anda.
 - Foto aslinya, agar Anda dapat membandingkannya saat mengoreksi.
 - Lagu Pustaka yang Anda salin ke partitur Anda sendiri, dan perubahan Anda pada lagu tersebut.
+- Sebuah nomor yang dibuat aplikasi secara acak, yang dipakai server untuk menghitung foto Anda (lihat bagian 5).
 - Pengaturan Anda (bahasa, warna, suara, koleksi, getar saat disentuh, kunci putar layar).
 - Pilihan Anda untuk setiap lagu, seperti tempo.
 - File suara dan video yang Anda pilih untuk disimpan, di folder Download perangkat Anda.
@@ -55,7 +56,7 @@ Saat dibuka, aplikasi juga membaca pemberitahuan publik singkat dari GitHub, seb
 
 ## 5. Rincian teknis permintaan
 
-Seperti pada setiap layanan internet, server dan jaringan di depannya melihat rincian teknis setiap permintaan, seperti waktu dan alamat IP. Server tidak mencatatnya. Server hanya mengingat, selama sekitar satu jam dan di memori kerjanya, berapa banyak foto yang datang dari suatu alamat, agar tidak ada yang dapat membebaninya secara berlebihan. Catatan yang dibuatnya untuk mencari kesalahan tidak berisi alamat maupun bagian apa pun dari foto Anda.
+Seperti pada setiap layanan internet, server dan jaringan di depannya melihat rincian teknis setiap permintaan, seperti waktu dan alamat IP. Server tidak mencatatnya. Server hanya mengingat, selama sekitar satu jam dan di memori kerjanya, berapa banyak foto yang datang dari suatu alamat, agar tidak ada yang dapat membebaninya secara berlebihan. Catatan yang dibuatnya untuk mencari kesalahan tidak berisi alamat maupun bagian apa pun dari foto Anda. Bersama setiap foto, aplikasi juga mengirim sebuah nomor yang dibuatnya secara acak di perangkat Anda. Nomor itu tidak mengatakan apa pun tentang Anda atau perangkat Anda. Server memakainya hanya untuk menghitung foto setiap perangkat secara terpisah, agar orang-orang yang berbagi satu sambungan internet tidak saling menghabiskan jatah, dan server juga melupakan nomor itu setelah sekitar satu jam.
 
 Sambungan mencapai server melalui Cloudflare, sebuah perusahaan jaringan yang melindungi server dari serangan dan beban berlebih. Sambungan terenkripsi dari perangkat Anda berakhir di Cloudflare, yang meneruskan setiap permintaan, termasuk foto, ke server. Karena itu, sistem Cloudflare menangani foto selama dalam perjalanan dan melihat rincian teknis permintaan. Cloudflare melakukan ini berdasarkan kebijakan privasinya sendiri: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ Inti laporan hak cipta dapat diteruskan kepada sumber materi tersebut, sebagaima
 
 ## 7. Iklan
 
-Aplikasi ini menampilkan iklan yang disediakan oleh Google AdMob, sebuah layanan Google. Iklan layar penuh dapat muncul saat Anda membuka aplikasi, sesekali saat Anda kembali ke daftar partitur Anda, dan saat Anda meminta aplikasi membaca halaman partitur, tetapi tidak pada layar tempat Anda membaca dan memainkan partitur. Anda juga dapat memilih untuk menonton satu iklan sampai selesai, dan sebagai gantinya aplikasi membaca lebih banyak halaman untuk Anda secara gratis dan sebagian iklan tidak muncul selama beberapa jam. Aplikasi menghitung, hanya di perangkat Anda, berapa halaman yang telah dibacanya untuk Anda hari ini, berapa halaman yang akan dibacanya secara gratis, dan kapan iklan terakhir ditampilkan; hitungan ini tidak dikirim ke mana pun. Partitur, foto, dan judul lagu Anda tidak pernah diberikan kepada Google.
+Aplikasi ini menampilkan iklan yang disediakan oleh Google AdMob, sebuah layanan Google. Iklan layar penuh dapat muncul saat Anda membuka aplikasi dan sesekali saat Anda kembali ke daftar partitur Anda, tetapi tidak saat aplikasi sedang membaca partitur dan tidak pada layar tempat Anda membaca dan memainkan partitur. Jika Anda ingin lebih banyak halaman gratis, Anda dapat memilih untuk menonton satu iklan sampai selesai, dan sebagai gantinya aplikasi membaca lebih banyak halaman untuk Anda secara gratis dan sebagian iklan tidak muncul selama beberapa jam. Aplikasi menghitung, hanya di perangkat Anda, berapa halaman yang telah dibacanya untuk Anda hari ini, berapa halaman yang akan dibacanya secara gratis, dan kapan iklan terakhir ditampilkan; hitungan ini tidak dikirim ke mana pun. Partitur, foto, dan judul lagu Anda tidak pernah diberikan kepada Google.
 
 Untuk menampilkan dan menghitung iklan, serta untuk mencegah penipuan, perangkat lunak Google di dalam aplikasi dapat mengumpulkan:
 

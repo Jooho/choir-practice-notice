@@ -1,6 +1,6 @@
 # Chính sách quyền riêng tư
 
-Phiên bản 9 — có hiệu lực từ ngày 13 tháng 12 năm 2026
+Phiên bản 11 — có hiệu lực từ ngày 15 tháng 12 năm 2026
 
 > Tài liệu này do nhà phát triển soạn, có tham khảo các chính sách được cấp phép mở. Tài liệu chưa được luật sư xem xét.
 
@@ -21,6 +21,7 @@ Liên hệ: jay.lee.public@gmail.com
 - Các bài hát được tạo từ ảnh chụp của bạn, và những chỗ bạn đã sửa.
 - Ảnh gốc, để bạn có thể so sánh khi sửa.
 - Các bài hát trong Thư viện mà bạn đã sao chép vào bản nhạc của riêng mình, và những thay đổi của bạn trên các bài đó.
+- Một con số do ứng dụng tạo ngẫu nhiên, máy chủ dùng để đếm số ảnh của bạn (xem mục 5).
 - Các cài đặt của bạn (ngôn ngữ, màu sắc, âm thanh, bộ sưu tập, rung khi chạm, khóa xoay màn hình).
 - Lựa chọn của bạn cho từng bài hát, chẳng hạn như nhịp độ.
 - Các tệp âm thanh và video mà bạn chọn lưu, trong thư mục Download (Tải xuống) của thiết bị.
@@ -55,7 +56,7 @@ Khi được mở, ứng dụng cũng đọc một thông báo công khai ngắn
 
 ## 5. Chi tiết kỹ thuật của các yêu cầu
 
-Như với mọi dịch vụ internet, máy chủ và mạng phía trước nó thấy các chi tiết kỹ thuật của mỗi yêu cầu, chẳng hạn như thời gian và địa chỉ IP. Máy chủ không ghi lại những thông tin này. Máy chủ chỉ nhớ, trong khoảng một giờ và trong bộ nhớ làm việc, có bao nhiêu ảnh đến từ một địa chỉ, để không ai có thể làm máy chủ bị quá tải. Các ghi chép mà máy chủ tạo ra để tìm lỗi không chứa địa chỉ nào và không chứa bất kỳ phần nào của ảnh của bạn.
+Như với mọi dịch vụ internet, máy chủ và mạng phía trước nó thấy các chi tiết kỹ thuật của mỗi yêu cầu, chẳng hạn như thời gian và địa chỉ IP. Máy chủ không ghi lại những thông tin này. Máy chủ chỉ nhớ, trong khoảng một giờ và trong bộ nhớ làm việc, có bao nhiêu ảnh đến từ một địa chỉ, để không ai có thể làm máy chủ bị quá tải. Các ghi chép mà máy chủ tạo ra để tìm lỗi không chứa địa chỉ nào và không chứa bất kỳ phần nào của ảnh của bạn. Cùng với mỗi ảnh, ứng dụng cũng gửi một con số mà nó đã tạo ngẫu nhiên trên thiết bị của bạn. Con số này không nói lên điều gì về bạn hay thiết bị của bạn. Máy chủ chỉ dùng nó để đếm riêng số ảnh của từng thiết bị, để những người dùng chung một đường truyền internet không dùng hết phần của nhau, và máy chủ cũng quên con số này sau khoảng một giờ.
 
 Kết nối đến máy chủ đi qua Cloudflare, một công ty mạng bảo vệ máy chủ khỏi các cuộc tấn công và tình trạng quá tải. Kết nối mã hóa từ thiết bị của bạn kết thúc tại Cloudflare, và Cloudflare chuyển tiếp từng yêu cầu, kể cả ảnh, đến máy chủ. Vì vậy, hệ thống của Cloudflare xử lý ảnh trong lúc ảnh đang được chuyển đi và thấy các chi tiết kỹ thuật của yêu cầu. Cloudflare làm việc này theo chính sách quyền riêng tư của riêng họ: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ Nội dung chính của một báo cáo bản quyền có thể được chuyể
 
 ## 7. Quảng cáo
 
-Ứng dụng hiển thị quảng cáo do Google AdMob, một dịch vụ của Google, cung cấp. Quảng cáo toàn màn hình có thể xuất hiện khi bạn mở ứng dụng, thỉnh thoảng khi bạn quay lại danh sách bản nhạc của mình, và khi bạn yêu cầu ứng dụng đọc các trang bản nhạc, nhưng không xuất hiện trên màn hình nơi bạn đọc và phát bản nhạc. Bạn cũng có thể chọn xem hết một quảng cáo; đổi lại, ứng dụng đọc thêm trang miễn phí cho bạn và một số quảng cáo sẽ không xuất hiện trong vài giờ. Ứng dụng chỉ đếm ngay trên thiết bị của bạn số trang đã đọc giúp bạn trong hôm nay, số trang sẽ đọc miễn phí và thời điểm quảng cáo được hiển thị lần gần nhất; các số liệu này không được gửi đi đâu cả. Bản nhạc, ảnh chụp và tên bài hát của bạn không bao giờ được đưa cho Google.
+Ứng dụng hiển thị quảng cáo do Google AdMob, một dịch vụ của Google, cung cấp. Quảng cáo toàn màn hình có thể xuất hiện khi bạn mở ứng dụng và thỉnh thoảng khi bạn quay lại danh sách bản nhạc của mình, nhưng không xuất hiện khi ứng dụng đang đọc bản nhạc hay trên màn hình nơi bạn đọc và phát bản nhạc. Khi muốn có thêm trang miễn phí, bạn có thể chọn xem hết một quảng cáo; đổi lại, ứng dụng đọc thêm trang miễn phí cho bạn và một số quảng cáo sẽ không xuất hiện trong vài giờ. Ứng dụng chỉ đếm ngay trên thiết bị của bạn số trang đã đọc giúp bạn trong hôm nay, số trang sẽ đọc miễn phí và thời điểm quảng cáo được hiển thị lần gần nhất; các số liệu này không được gửi đi đâu cả. Bản nhạc, ảnh chụp và tên bài hát của bạn không bao giờ được đưa cho Google.
 
 Để hiển thị và đếm quảng cáo, và để ngăn chặn gian lận, phần mềm của Google bên trong ứng dụng có thể thu thập:
 

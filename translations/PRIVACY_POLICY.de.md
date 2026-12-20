@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Version 9 — gültig ab 13. Dezember 2026
+Version 11 — gültig ab 15. Dezember 2026
 
 > Dieses Dokument wurde vom Entwickler in Anlehnung an frei lizenzierte Richtlinien verfasst. Es wurde nicht von einem Anwalt geprüft.
 
@@ -21,6 +21,7 @@ Kontakt: jay.lee.public@gmail.com
 - Die Lieder, die aus deinen Fotos erstellt wurden, und deine Korrekturen.
 - Die Originalfotos, damit du beim Korrigieren vergleichen kannst.
 - Lieder aus der Bibliothek, die du in deine eigenen Noten kopiert hast, und deine Änderungen daran.
+- Eine Zahl, die die App zufällig erzeugt hat und anhand derer der Server deine Fotos zählt (siehe Abschnitt 5).
 - Deine Einstellungen (Sprache, Farben, Klang, Sammlungen, Vibration beim Tippen, Sperre der Bildschirmdrehung).
 - Deine Auswahl für jedes einzelne Lied, zum Beispiel das Tempo.
 - Ton- und Videodateien, die du selbst speicherst, im Ordner „Download“ deines Geräts.
@@ -55,7 +56,7 @@ Beim Öffnen liest die App außerdem einen kurzen öffentlichen Hinweis von GitH
 
 ## 5. Technische Angaben zu Anfragen
 
-Wie bei jedem Internetdienst sehen der Server und das vorgeschaltete Netzwerk die technischen Angaben jeder Anfrage, zum Beispiel die Uhrzeit und die IP-Adresse. Der Server schreibt diese nicht auf. Er merkt sich nur für etwa eine Stunde in seinem Arbeitsspeicher, wie viele Fotos von einer Adresse gekommen sind, damit niemand ihn überlasten kann. Die Notizen, die er zur Fehlersuche schreibt, enthalten keine Adresse und keinen Teil deines Fotos.
+Wie bei jedem Internetdienst sehen der Server und das vorgeschaltete Netzwerk die technischen Angaben jeder Anfrage, zum Beispiel die Uhrzeit und die IP-Adresse. Der Server schreibt diese nicht auf. Er merkt sich nur für etwa eine Stunde in seinem Arbeitsspeicher, wie viele Fotos von einer Adresse gekommen sind, damit niemand ihn überlasten kann. Die Notizen, die er zur Fehlersuche schreibt, enthalten keine Adresse und keinen Teil deines Fotos. Mit jedem Foto sendet die App außerdem eine Zahl, die sie auf deinem Gerät zufällig erzeugt hat. Die Zahl sagt nichts über dich oder dein Gerät aus. Der Server verwendet sie nur, um die Fotos jedes Geräts getrennt zu zählen, damit Personen, die sich einen Internetanschluss teilen, einander nicht den Anteil wegnehmen, und er vergisst auch diese Zahl nach etwa einer Stunde.
 
 Die Verbindung erreicht den Server über Cloudflare, ein Netzwerkunternehmen, das den Server vor Angriffen und Überlastung schützt. Die verschlüsselte Verbindung von deinem Gerät endet bei Cloudflare, das jede Anfrage, einschließlich des Fotos, an den Server weiterleitet. Die Systeme von Cloudflare verarbeiten das Foto daher auf seinem Weg und sehen die technischen Angaben der Anfrage. Cloudflare tut dies nach seiner eigenen Datenschutzerklärung: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ Der Inhalt einer Urheberrechtsmeldung kann an die Quelle des Materials weitergeg
 
 ## 7. Werbung
 
-Die App zeigt Werbung, die von Google AdMob geliefert wird, einem Dienst von Google. Eine Werbung im Vollbild kann erscheinen, wenn du die App öffnest, hin und wieder, wenn du zu deiner Notenliste zurückkehrst, und wenn du die App Notenseiten lesen lässt, nicht aber auf dem Bildschirm, auf dem du Noten liest und abspielst. Du kannst dir auch freiwillig eine Werbung bis zum Ende ansehen; dafür liest die App weitere Seiten kostenlos für dich, und manche Werbung erscheint einige Stunden lang nicht. Die App zählt allein auf deinem Gerät, wie viele Seiten sie heute für dich gelesen hat, wie viele sie kostenlos lesen wird und wann zuletzt eine Werbung gezeigt wurde; diese Zählungen werden nirgendwohin gesendet. Deine Noten, Fotos und Liedtitel werden niemals an Google gegeben.
+Die App zeigt Werbung, die von Google AdMob geliefert wird, einem Dienst von Google. Eine Werbung im Vollbild kann erscheinen, wenn du die App öffnest und hin und wieder, wenn du zu deiner Notenliste zurückkehrst, nicht aber, während die App Noten liest, und nicht auf dem Bildschirm, auf dem du Noten liest und abspielst. Wenn du mehr kostenlose Seiten möchtest, kannst du dir freiwillig eine Werbung bis zum Ende ansehen; dafür liest die App weitere Seiten kostenlos für dich, und manche Werbung erscheint einige Stunden lang nicht. Die App zählt allein auf deinem Gerät, wie viele Seiten sie heute für dich gelesen hat, wie viele sie kostenlos lesen wird und wann zuletzt eine Werbung gezeigt wurde; diese Zählungen werden nirgendwohin gesendet. Deine Noten, Fotos und Liedtitel werden niemals an Google gegeben.
 
 Um Werbung anzuzeigen und zu zählen und um Betrug zu verhindern, kann die Software von Google in der App Folgendes erheben:
 

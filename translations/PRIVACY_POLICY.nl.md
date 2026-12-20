@@ -1,6 +1,6 @@
 # Privacybeleid
 
-Versie 9 — geldig vanaf 13 december 2026
+Versie 11 — geldig vanaf 15 december 2026
 
 > Dit document is door de ontwikkelaar geschreven met behulp van openlijk gelicentieerde beleidsteksten. Het is niet door een jurist gecontroleerd.
 
@@ -21,6 +21,7 @@ Contact: jay.lee.public@gmail.com
 - De liederen die van je foto's zijn gemaakt, en je correcties.
 - De originele foto's, zodat je ze kunt vergelijken tijdens het corrigeren.
 - Liederen uit de bibliotheek die je naar je eigen partituren hebt gekopieerd, en je wijzigingen daarin.
+- Een getal dat de app willekeurig heeft gemaakt en waarmee de server je foto's telt (zie paragraaf 5).
 - Je instellingen (taal, kleuren, geluid, verzamelingen, trillen bij aanraken, vergrendeling van schermdraaiing).
 - Je keuzes per lied, zoals het tempo.
 - Geluids- en videobestanden die je zelf opslaat, in de map Download van je apparaat.
@@ -55,7 +56,7 @@ Bij het openen leest de app ook een korte openbare mededeling van GitHub, een di
 
 ## 5. Technische gegevens van verzoeken
 
-Zoals bij elke internetdienst zien de server en het netwerk ervoor de technische gegevens van elk verzoek, zoals het tijdstip en het IP-adres. De server schrijft die niet op. Hij onthoudt alleen, gedurende ongeveer een uur en in zijn werkgeheugen, hoeveel foto's er van een adres zijn gekomen, zodat niemand hem kan overbelasten. De aantekeningen die hij maakt om fouten op te sporen, bevatten geen adres en geen enkel deel van je foto.
+Zoals bij elke internetdienst zien de server en het netwerk ervoor de technische gegevens van elk verzoek, zoals het tijdstip en het IP-adres. De server schrijft die niet op. Hij onthoudt alleen, gedurende ongeveer een uur en in zijn werkgeheugen, hoeveel foto's er van een adres zijn gekomen, zodat niemand hem kan overbelasten. De aantekeningen die hij maakt om fouten op te sporen, bevatten geen adres en geen enkel deel van je foto. Bij elke foto stuurt de app ook een getal mee dat ze willekeurig op je apparaat heeft gemaakt. Het getal zegt niets over jou of je apparaat. De server gebruikt het alleen om de foto's van elk apparaat apart te tellen, zodat mensen die één internetverbinding delen elkaars deel niet opgebruiken, en vergeet ook dit getal na ongeveer een uur.
 
 De verbinding bereikt de server via Cloudflare, een netwerkbedrijf dat de server beschermt tegen aanvallen en overbelasting. De versleutelde verbinding vanaf je apparaat eindigt bij Cloudflare, dat elk verzoek, inclusief de foto, doorgeeft aan de server. De systemen van Cloudflare verwerken de foto dus terwijl die onderweg is en zien de technische gegevens van het verzoek. Cloudflare doet dit volgens zijn eigen privacybeleid: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ De inhoud van een auteursrechtmelding kan worden doorgegeven aan de bron van het
 
 ## 7. Advertenties
 
-De app toont advertenties die worden geleverd door Google AdMob, een dienst van Google. Een advertentie over het hele scherm kan verschijnen wanneer je de app opent, af en toe wanneer je terugkomt bij je lijst met partituren, en wanneer je de app vraagt pagina's bladmuziek te lezen, niet op het scherm waar je een partituur leest en afspeelt. Je kunt er ook voor kiezen één advertentie tot het einde te bekijken; daarvoor leest de app gratis meer pagina's voor je en verschijnen sommige advertenties enkele uren niet. De app telt alleen op je eigen apparaat hoeveel pagina's hij vandaag voor je heeft gelezen, hoeveel hij er gratis zal lezen en wanneer er voor het laatst een advertentie is getoond; deze tellingen worden nergens naartoe gestuurd. Je partituren, foto's en liedtitels worden nooit aan Google gegeven.
+De app toont advertenties die worden geleverd door Google AdMob, een dienst van Google. Een advertentie over het hele scherm kan verschijnen wanneer je de app opent en af en toe wanneer je terugkomt bij je lijst met partituren, niet terwijl de app een partituur leest en niet op het scherm waar je een partituur leest en afspeelt. Als je meer gratis pagina's wilt, kun je ervoor kiezen één advertentie tot het einde te bekijken; daarvoor leest de app gratis meer pagina's voor je en verschijnen sommige advertenties enkele uren niet. De app telt alleen op je eigen apparaat hoeveel pagina's hij vandaag voor je heeft gelezen, hoeveel hij er gratis zal lezen en wanneer er voor het laatst een advertentie is getoond; deze tellingen worden nergens naartoe gestuurd. Je partituren, foto's en liedtitels worden nooit aan Google gegeven.
 
 Om advertenties te tonen en te tellen, en om fraude te voorkomen, kan de software van Google in de app het volgende verzamelen:
 

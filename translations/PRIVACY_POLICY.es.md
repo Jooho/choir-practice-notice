@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Versión 9 — en vigor desde el 13 de diciembre de 2026
+Versión 11 — en vigor desde el 15 de diciembre de 2026
 
 > Este documento lo redactó el desarrollador tomando como referencia políticas con licencia abierta. No ha sido revisado por un abogado.
 
@@ -21,6 +21,7 @@ Contacto: jay.lee.public@gmail.com
 - Las canciones creadas a partir de tus fotos y tus correcciones.
 - Las fotos originales, para que puedas compararlas mientras corriges.
 - Las canciones de la Biblioteca que copiaste a tus propias partituras y los cambios que les hiciste.
+- Un número que la app creó al azar y con el que el servidor cuenta tus fotos (véase la sección 5).
 - Tus ajustes (idioma, colores, sonido, colecciones, vibración al tocar, bloqueo de la rotación de la pantalla).
 - Lo que eliges para cada canción, como el tempo.
 - Los archivos de sonido y de video que decidas guardar, en la carpeta Descargas (Download) de tu dispositivo.
@@ -55,7 +56,7 @@ Al abrirse, la app también lee un breve aviso público en GitHub, un servicio d
 
 ## 5. Datos técnicos de las solicitudes
 
-Como en cualquier servicio de internet, el servidor y la red que está delante de él ven los datos técnicos de cada solicitud, como la hora y la dirección IP. El servidor no los anota. Solo recuerda, durante una hora aproximadamente y en su memoria de trabajo, cuántas fotos llegaron desde una dirección, para que nadie pueda sobrecargarlo. Las notas que escribe para encontrar fallos no contienen ninguna dirección ni ninguna parte de tu foto.
+Como en cualquier servicio de internet, el servidor y la red que está delante de él ven los datos técnicos de cada solicitud, como la hora y la dirección IP. El servidor no los anota. Solo recuerda, durante una hora aproximadamente y en su memoria de trabajo, cuántas fotos llegaron desde una dirección, para que nadie pueda sobrecargarlo. Las notas que escribe para encontrar fallos no contienen ninguna dirección ni ninguna parte de tu foto. Con cada foto, la app también envía un número que creó al azar en tu dispositivo. El número no dice nada sobre ti ni sobre tu dispositivo. El servidor lo usa solo para contar por separado las fotos de cada dispositivo, de modo que las personas que comparten una misma conexión a internet no agoten la parte de las demás, y también olvida ese número al cabo de una hora aproximadamente.
 
 La conexión llega al servidor a través de Cloudflare, una empresa de redes que protege el servidor de ataques y sobrecargas. La conexión cifrada desde tu dispositivo termina en Cloudflare, que pasa cada solicitud, foto incluida, al servidor. Por lo tanto, los sistemas de Cloudflare manejan la foto mientras va de camino y ven los datos técnicos de la solicitud. Cloudflare lo hace según su propia política de privacidad: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ El contenido de un aviso sobre derechos de autor puede transmitirse a la fuente 
 
 ## 7. Publicidad
 
-La app muestra anuncios proporcionados por Google AdMob, un servicio de Google. Puede aparecer un anuncio a pantalla completa al abrir la app, de vez en cuando al volver a tu lista de partituras, y cuando pides a la app que lea páginas de partitura, no en la pantalla donde lees y reproduces una partitura. También puedes elegir ver un anuncio hasta el final; a cambio, la app lee más páginas para ti gratis y algunos anuncios no aparecen durante unas horas. La app cuenta, solo en tu dispositivo, cuántas páginas ha leído hoy para ti, cuántas leerá gratis y cuándo se mostró un anuncio por última vez; estos recuentos no se envían a ningún sitio. Tus partituras, tus fotos y los títulos de tus canciones nunca se entregan a Google.
+La app muestra anuncios proporcionados por Google AdMob, un servicio de Google. Puede aparecer un anuncio a pantalla completa al abrir la app y de vez en cuando al volver a tu lista de partituras, no mientras la app lee una partitura ni en la pantalla donde lees y reproduces una partitura. Cuando quieras más páginas gratis, puedes elegir ver un anuncio hasta el final; a cambio, la app lee más páginas para ti gratis y algunos anuncios no aparecen durante unas horas. La app cuenta, solo en tu dispositivo, cuántas páginas ha leído hoy para ti, cuántas leerá gratis y cuándo se mostró un anuncio por última vez; estos recuentos no se envían a ningún sitio. Tus partituras, tus fotos y los títulos de tus canciones nunca se entregan a Google.
 
 Para mostrar y contar los anuncios, y para prevenir el fraude, el programa de Google dentro de la app puede recopilar:
 

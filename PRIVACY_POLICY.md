@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Version 9 — effective 13 December 2026
+Version 11 — effective 15 December 2026
 
 > This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
 
@@ -21,6 +21,7 @@ Contact: jay.lee.public@gmail.com
 - The songs produced from your photos, and your corrections.
 - The original photos, so you can compare them while correcting.
 - Library songs you copied into your own scores, and your changes to them.
+- A number the app made up at random, by which the server counts your photos (see section 5).
 - Your settings (language, colours, sound, collections, touch buzz, screen rotation lock).
 - Your choices for each song, such as tempo.
 - Sound and video files you choose to save, in your device's Download folder.
@@ -55,7 +56,7 @@ When it is opened, the app also reads a short public notice from GitHub, a file-
 
 ## 5. Technical details of requests
 
-As with any internet service, the server and the network in front of it see the technical details of each request, such as the time and the IP address. The server does not write these down. It only remembers, for about one hour and in its working memory, how many photos came from an address, so that nobody can overload it. The notes it writes for finding faults contain no address and no part of your photo.
+As with any internet service, the server and the network in front of it see the technical details of each request, such as the time and the IP address. The server does not write these down. It only remembers, for about one hour and in its working memory, how many photos came from an address, so that nobody can overload it. The notes it writes for finding faults contain no address and no part of your photo. With each photo the app also sends a number that it made up at random on your device. The number says nothing about you or your device. The server uses it only to count the photos of each device separately, so that people who share one internet connection do not use up each other's share, and it forgets the number after about one hour as well.
 
 The connection reaches the server through Cloudflare, a network company that protects the server from attacks and overload. The encrypted connection from your device ends at Cloudflare, which passes each request, photo included, on to the server. Cloudflare's systems therefore handle the photo while it is on its way and see the technical details of the request. Cloudflare does this under its own privacy policy: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ The substance of a copyright report may be passed to the source of the material,
 
 ## 7. Advertising
 
-The app shows advertisements supplied by Google AdMob, a service of Google. A full-screen advertisement may appear when you open the app, now and then when you come back to your list of scores, and when you ask the app to read pages of score, not on the screen where you read and play a score. You may also choose to watch one advertisement to its end, for which the app reads more pages for you free and some advertisements do not appear for some hours. The app counts on your device alone how many pages it has read for you today, how many it will read free, and when an advertisement was last shown; these counts are not sent anywhere. Your scores, photos and song titles are never given to Google.
+The app shows advertisements supplied by Google AdMob, a service of Google. A full-screen advertisement may appear when you open the app and now and then when you come back to your list of scores, not while the app reads a score and not on the screen where you read and play a score. When you want more free pages, you may choose to watch one advertisement to its end; the app then reads more pages for you free and some advertisements do not appear for some hours. The app counts on your device alone how many pages it has read for you today, how many it will read free, and when an advertisement was last shown; these counts are not sent anywhere. Your scores, photos and song titles are never given to Google.
 
 To show and count advertisements, and to prevent fraud, Google's software inside the app may collect:
 

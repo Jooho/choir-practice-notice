@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-Wersja 9 — obowiązuje od 13 grudnia 2026 r.
+Wersja 11 — obowiązuje od 15 grudnia 2026 r.
 
 > Ten dokument został napisany przez twórcę aplikacji na podstawie zasad udostępnionych na otwartych licencjach. Nie został sprawdzony przez prawnika.
 
@@ -21,6 +21,7 @@ Kontakt: jay.lee.public@gmail.com
 - Utwory utworzone z Twoich zdjęć oraz Twoje poprawki.
 - Oryginalne zdjęcia, aby można je było porównać podczas poprawiania.
 - Utwory z Biblioteki skopiowane do Twoich własnych partytur oraz Twoje zmiany w nich.
+- Liczba, którą aplikacja utworzyła losowo i według której serwer liczy Twoje zdjęcia (zob. punkt 5).
 - Twoje ustawienia (język, kolory, dźwięk, zbiory, wibracja przy dotyku, blokada obracania ekranu).
 - Twoje wybory dla poszczególnych utworów, na przykład tempo.
 - Pliki dźwiękowe i wideo, które zapiszesz, w folderze Pobrane (Download) na Twoim urządzeniu.
@@ -55,7 +56,7 @@ Po otwarciu aplikacja odczytuje też krótki publiczny komunikat z GitHub, serwi
 
 ## 5. Szczegóły techniczne żądań
 
-Jak w przypadku każdej usługi internetowej, serwer i sieć przed nim widzą szczegóły techniczne każdego żądania, takie jak czas i adres IP. Serwer ich nie zapisuje. Pamięta jedynie, przez około godzinę i w swojej pamięci roboczej, ile zdjęć przyszło z danego adresu, aby nikt nie mógł go przeciążyć. Notatki, które zapisuje w celu wykrywania błędów, nie zawierają adresu ani żadnej części Twojego zdjęcia.
+Jak w przypadku każdej usługi internetowej, serwer i sieć przed nim widzą szczegóły techniczne każdego żądania, takie jak czas i adres IP. Serwer ich nie zapisuje. Pamięta jedynie, przez około godzinę i w swojej pamięci roboczej, ile zdjęć przyszło z danego adresu, aby nikt nie mógł go przeciążyć. Notatki, które zapisuje w celu wykrywania błędów, nie zawierają adresu ani żadnej części Twojego zdjęcia. Z każdym zdjęciem aplikacja wysyła też liczbę, którą utworzyła losowo na Twoim urządzeniu. Liczba ta nie mówi nic o Tobie ani o Twoim urządzeniu. Serwer używa jej wyłącznie po to, by osobno liczyć zdjęcia z każdego urządzenia, tak aby osoby korzystające z jednego łącza internetowego nie zużywały nawzajem swojego limitu, i również tę liczbę zapomina po około godzinie.
 
 Połączenie dociera do serwera przez Cloudflare, firmę sieciową, która chroni serwer przed atakami i przeciążeniem. Szyfrowane połączenie z Twojego urządzenia kończy się w Cloudflare, który przekazuje każde żądanie, łącznie ze zdjęciem, do serwera. Systemy Cloudflare przetwarzają więc zdjęcie w drodze i widzą szczegóły techniczne żądania. Cloudflare robi to zgodnie z własną polityką prywatności: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ Treść zgłoszenia dotyczącego praw autorskich może zostać przekazana źród
 
 ## 7. Reklamy
 
-Aplikacja wyświetla reklamy dostarczane przez Google AdMob, usługę Google. Reklama pełnoekranowa może pojawić się, gdy otwierasz aplikację, co jakiś czas, gdy wracasz do listy swoich partytur, oraz gdy prosisz aplikację o odczytanie stron nut, ale nie na ekranie, na którym czytasz i odtwarzasz partyturę. Możesz też zdecydować się obejrzeć jedną reklamę do końca, za co aplikacja odczytuje dla Ciebie za darmo więcej stron, a niektóre reklamy nie pojawiają się przez kilka godzin. Aplikacja liczy wyłącznie na Twoim urządzeniu, ile stron odczytała dziś dla Ciebie, ile odczyta za darmo i kiedy ostatnio wyświetlono reklamę; te dane nie są nigdzie wysyłane. Twoje partytury, zdjęcia i tytuły utworów nigdy nie są przekazywane Google.
+Aplikacja wyświetla reklamy dostarczane przez Google AdMob, usługę Google. Reklama pełnoekranowa może pojawić się, gdy otwierasz aplikację, i co jakiś czas, gdy wracasz do listy swoich partytur, ale nie wtedy, gdy aplikacja odczytuje nuty, i nie na ekranie, na którym czytasz i odtwarzasz partyturę. Gdy chcesz więcej darmowych stron, możesz zdecydować się obejrzeć jedną reklamę do końca, za co aplikacja odczytuje dla Ciebie za darmo więcej stron, a niektóre reklamy nie pojawiają się przez kilka godzin. Aplikacja liczy wyłącznie na Twoim urządzeniu, ile stron odczytała dziś dla Ciebie, ile odczyta za darmo i kiedy ostatnio wyświetlono reklamę; te dane nie są nigdzie wysyłane. Twoje partytury, zdjęcia i tytuły utworów nigdy nie są przekazywane Google.
 
 Aby wyświetlać i liczyć reklamy oraz zapobiegać oszustwom, oprogramowanie Google w aplikacji może zbierać:
 

@@ -1,6 +1,6 @@
 # Patakaran sa Privacy
 
-Bersyon 9 — may bisa simula 13 Disyembre 2026
+Bersyon 11 — may bisa simula 15 Disyembre 2026
 
 > Isinulat ang dokumentong ito ng developer batay sa mga patakarang may bukas na lisensya (openly licensed). Hindi pa ito nasuri ng isang abogado.
 
@@ -21,6 +21,7 @@ Kontak: jay.lee.public@gmail.com
 - Ang mga kantang nagawa mula sa mga photo mo, at ang mga pagwawasto mo.
 - Ang mga orihinal na photo, para maikumpara mo ang mga ito habang nagwawasto.
 - Ang mga kanta mula sa Library na kinopya mo sa sarili mong mga piyesa, at ang mga binago mo sa mga ito.
+- Isang numerong ginawa ng app nang random, na ginagamit ng server para bilangin ang mga photo mo (tingnan ang seksiyon 5).
 - Ang mga setting mo (wika, mga kulay, tunog, mga koleksiyon, vibration kapag pumindot, lock ng pag-ikot ng screen).
 - Ang mga pinili mo para sa bawat kanta, gaya ng tempo.
 - Ang mga sound at video file na pinili mong i-save, sa Download folder ng device mo.
@@ -55,7 +56,7 @@ Kapag binuksan ang app, nagbabasa rin ito ng isang maikling pampublikong abiso m
 
 ## 5. Mga teknikal na detalye ng mga request
 
-Gaya ng sa anumang serbisyo sa internet, nakikita ng server at ng network na nasa harap nito ang mga teknikal na detalye ng bawat request, gaya ng oras at IP address. Hindi ito isinusulat ng server. Ang tanging tinatandaan nito, nang mga isang oras at sa working memory nito, ay kung ilang photo ang nanggaling sa isang address, para walang makapag-overload dito. Ang mga talang isinusulat nito para maghanap ng mga sira ay walang address at walang anumang bahagi ng photo mo.
+Gaya ng sa anumang serbisyo sa internet, nakikita ng server at ng network na nasa harap nito ang mga teknikal na detalye ng bawat request, gaya ng oras at IP address. Hindi ito isinusulat ng server. Ang tanging tinatandaan nito, nang mga isang oras at sa working memory nito, ay kung ilang photo ang nanggaling sa isang address, para walang makapag-overload dito. Ang mga talang isinusulat nito para maghanap ng mga sira ay walang address at walang anumang bahagi ng photo mo. Kasama ng bawat photo, nagpapadala rin ang app ng isang numerong ginawa nito nang random sa device mo. Walang sinasabi ang numerong ito tungkol sa iyo o sa device mo. Ginagamit lang ito ng server para bilangin nang hiwalay ang mga photo ng bawat device, para hindi maubos ng mga taong magkakasama sa iisang koneksiyon sa internet ang bahagi ng isa't isa, at kinakalimutan din nito ang numero pagkalipas ng mga isang oras.
 
 Umaabot sa server ang koneksyon sa pamamagitan ng Cloudflare, isang network company na nagpoprotekta sa server laban sa mga atake at overload. Nagtatapos sa Cloudflare ang naka-encrypt na koneksyon mula sa device mo, at ipinapasa ng Cloudflare ang bawat request, kasama ang photo, sa server. Kaya hinahawakan ng mga sistema ng Cloudflare ang photo habang nasa daan ito at nakikita nila ang mga teknikal na detalye ng request. Ginagawa ito ng Cloudflare sa ilalim ng sarili nitong patakaran sa privacy: https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ Ang nilalaman ng isang ulat sa copyright ay maaaring ipasa sa pinagmulan ng mate
 
 ## 7. Patalastas
 
-Nagpapakita ang app ng mga patalastas na mula sa Google AdMob, isang serbisyo ng Google. Maaaring lumabas ang isang full-screen na patalastas kapag binuksan mo ang app, paminsan-minsan kapag bumalik ka sa listahan mo ng mga piyesa, at kapag ipinabasa mo sa app ang mga pahina ng piyesa, pero hindi sa screen kung saan mo binabasa at pinapatugtog ang isang piyesa. Maaari mo ring piliing panoorin ang isang patalastas hanggang dulo, at kapalit nito ay magbabasa ang app ng mas maraming pahina para sa iyo nang libre at hindi lalabas ang ilang patalastas sa loob ng ilang oras. Binibilang ng app, sa device mo lamang, kung ilang pahina na ang nabasa nito para sa iyo ngayong araw, kung ilan ang babasahin nito nang libre, at kung kailan huling ipinakita ang isang patalastas; hindi ipinapadala kahit saan ang mga bilang na ito. Hindi kailanman ibinibigay sa Google ang mga piyesa, photo at pamagat ng kanta mo.
+Nagpapakita ang app ng mga patalastas na mula sa Google AdMob, isang serbisyo ng Google. Maaaring lumabas ang isang full-screen na patalastas kapag binuksan mo ang app at paminsan-minsan kapag bumalik ka sa listahan mo ng mga piyesa, pero hindi habang nagbabasa ang app ng piyesa at hindi sa screen kung saan mo binabasa at pinapatugtog ang isang piyesa. Kapag gusto mo ng mas maraming libreng pahina, maaari mong piliing panoorin ang isang patalastas hanggang dulo, at kapalit nito ay magbabasa ang app ng mas maraming pahina para sa iyo nang libre at hindi lalabas ang ilang patalastas sa loob ng ilang oras. Binibilang ng app, sa device mo lamang, kung ilang pahina na ang nabasa nito para sa iyo ngayong araw, kung ilan ang babasahin nito nang libre, at kung kailan huling ipinakita ang isang patalastas; hindi ipinapadala kahit saan ang mga bilang na ito. Hindi kailanman ibinibigay sa Google ang mga piyesa, photo at pamagat ng kanta mo.
 
 Para magpakita at magbilang ng mga patalastas, at para pigilan ang pandaraya, maaaring kolektahin ng software ng Google sa loob ng app ang:
 

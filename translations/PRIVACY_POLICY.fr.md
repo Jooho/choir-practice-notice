@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-Version 9 — en vigueur à compter du 13 décembre 2026
+Version 11 — en vigueur à compter du 15 décembre 2026
 
 > Ce document a été rédigé par le développeur en s'inspirant de politiques sous licence libre. Il n'a pas été relu par un avocat.
 
@@ -21,6 +21,7 @@ Contact : jay.lee.public@gmail.com
 - Les chants obtenus à partir de vos photos, et vos corrections.
 - Les photos d'origine, pour que vous puissiez les comparer pendant vos corrections.
 - Les chants de la Bibliothèque que vous avez copiés dans vos propres partitions, et les modifications que vous y avez apportées.
+- Un nombre que l'application a créé au hasard et qui sert au serveur à compter vos photos (voir la section 5).
 - Vos réglages (langue, couleurs, son, collections, vibration au toucher, verrouillage de la rotation de l'écran).
 - Vos choix pour chaque chant, comme le tempo.
 - Les fichiers audio et vidéo que vous choisissez d'enregistrer, dans le dossier Download (Téléchargements) de votre appareil.
@@ -55,7 +56,7 @@ La Bibliothèque est intégrée à l'application. Ouvrir, écouter, copier ou mo
 
 ## 5. Détails techniques des demandes
 
-Comme pour tout service sur Internet, le serveur et le réseau placé devant lui voient les détails techniques de chaque demande, comme l'heure et l'adresse IP. Le serveur ne les enregistre pas. Il retient seulement, pendant environ une heure et dans sa mémoire de travail, combien de photos sont venues d'une même adresse, afin que personne ne puisse le surcharger. Les notes qu'il écrit pour trouver les pannes ne contiennent aucune adresse ni aucune partie de votre photo.
+Comme pour tout service sur Internet, le serveur et le réseau placé devant lui voient les détails techniques de chaque demande, comme l'heure et l'adresse IP. Le serveur ne les enregistre pas. Il retient seulement, pendant environ une heure et dans sa mémoire de travail, combien de photos sont venues d'une même adresse, afin que personne ne puisse le surcharger. Les notes qu'il écrit pour trouver les pannes ne contiennent aucune adresse ni aucune partie de votre photo. Avec chaque photo, l'application envoie aussi un nombre qu'elle a créé au hasard sur votre appareil. Ce nombre ne dit rien sur vous ni sur votre appareil. Le serveur s'en sert uniquement pour compter séparément les photos de chaque appareil, afin que les personnes qui partagent une même connexion Internet n'épuisent pas la part des autres, et il oublie aussi ce nombre au bout d'environ une heure.
 
 La connexion parvient au serveur en passant par Cloudflare, une entreprise de réseau qui protège le serveur contre les attaques et les surcharges. La connexion chiffrée partant de votre appareil se termine chez Cloudflare, qui transmet chaque demande, photo comprise, au serveur. Les systèmes de Cloudflare traitent donc la photo pendant son trajet et voient les détails techniques de la demande. Cloudflare le fait selon sa propre politique de confidentialité : https://www.cloudflare.com/privacypolicy/
 
@@ -77,7 +78,7 @@ Le contenu d'un signalement de droit d'auteur peut être transmis à la source d
 
 ## 7. Publicité
 
-L'application affiche des publicités fournies par Google AdMob, un service de Google. Une publicité en plein écran peut apparaître à l'ouverture de l'application, de temps en temps lorsque vous revenez à votre liste de partitions, et lorsque vous demandez à l'application de lire des pages de partition, mais pas sur l'écran où vous lisez et écoutez une partition. Vous pouvez aussi choisir de regarder une publicité jusqu'au bout, en échange de quoi l'application lit gratuitement d'autres pages pour vous et certaines publicités n'apparaissent pas pendant quelques heures. L'application compte, sur votre appareil uniquement, le nombre de pages qu'elle a lues pour vous aujourd'hui, le nombre de pages qu'elle lira gratuitement et le moment où une publicité a été affichée pour la dernière fois ; ces décomptes ne sont envoyés nulle part. Vos partitions, vos photos et les titres de vos chants ne sont jamais communiqués à Google.
+L'application affiche des publicités fournies par Google AdMob, un service de Google. Une publicité en plein écran peut apparaître à l'ouverture de l'application et de temps en temps lorsque vous revenez à votre liste de partitions, mais pas pendant que l'application lit une partition ni sur l'écran où vous lisez et écoutez une partition. Quand vous voulez plus de pages gratuites, vous pouvez choisir de regarder une publicité jusqu'au bout, en échange de quoi l'application lit gratuitement d'autres pages pour vous et certaines publicités n'apparaissent pas pendant quelques heures. L'application compte, sur votre appareil uniquement, le nombre de pages qu'elle a lues pour vous aujourd'hui, le nombre de pages qu'elle lira gratuitement et le moment où une publicité a été affichée pour la dernière fois ; ces décomptes ne sont envoyés nulle part. Vos partitions, vos photos et les titres de vos chants ne sont jamais communiqués à Google.
 
 Pour afficher et compter les publicités, et pour prévenir la fraude, le logiciel de Google intégré à l'application peut collecter :
 
