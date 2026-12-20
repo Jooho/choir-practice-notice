@@ -2,8 +2,6 @@
 
 Versi 11 — berlaku mulai 15 Desember 2026
 
-> Dokumen ini ditulis oleh pengembang dengan mengacu pada kebijakan-kebijakan berlisensi terbuka. Dokumen ini belum diperiksa oleh pengacara.
-
 > Dokumen ini adalah terjemahan dari Kebijakan Privasi berbahasa Inggris. Terjemahan ini disediakan untuk membantu Anda; jika terjemahan ini berbeda dari teks bahasa Inggris, yang berlaku adalah teks bahasa Inggris.
 
 ## 1. Ringkasan

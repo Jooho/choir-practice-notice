@@ -2,8 +2,6 @@
 
 Version 7 — effective 11 December 2026
 
-> This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
-
 ## 1. What the app does and does not do
 
 ChoirNote is a tool for recognising sheet music and practising it. Music gets into the app in two ways:

@@ -2,8 +2,6 @@
 
 Phiên bản 11 — có hiệu lực từ ngày 15 tháng 12 năm 2026
 
-> Tài liệu này do nhà phát triển soạn, có tham khảo các chính sách được cấp phép mở. Tài liệu chưa được luật sư xem xét.
-
 > Tài liệu này là bản dịch của Chính sách quyền riêng tư bằng tiếng Anh. Bản dịch được cung cấp để giúp bạn; nếu bản dịch này khác với văn bản tiếng Anh, văn bản tiếng Anh sẽ được áp dụng.
 
 ## 1. Tóm tắt

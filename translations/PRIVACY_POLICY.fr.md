@@ -2,8 +2,6 @@
 
 Version 11 — en vigueur à compter du 15 décembre 2026
 
-> Ce document a été rédigé par le développeur en s'inspirant de politiques sous licence libre. Il n'a pas été relu par un avocat.
-
 > Ce document est une traduction du texte original en anglais, fournie pour vous aider. Si cette traduction diffère du texte anglais, c'est le texte anglais qui s'applique.
 
 ## 1. En bref

@@ -2,8 +2,6 @@
 
 Versie 11 — geldig vanaf 15 december 2026
 
-> Dit document is door de ontwikkelaar geschreven met behulp van openlijk gelicentieerde beleidsteksten. Het is niet door een jurist gecontroleerd.
-
 > Dit document is een vertaling van het Engelse privacybeleid. Het is bedoeld om je te helpen. Als deze vertaling afwijkt van de Engelse tekst, geldt de Engelse tekst.
 
 ## 1. Korte versie

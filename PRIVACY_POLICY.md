@@ -2,8 +2,6 @@
 
 Version 11 — effective 15 December 2026
 
-> This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
-
 > The app also shows this policy in its other languages. Those translations are there to help you; if a translation differs from this English text, the English text applies.
 
 ## 1. Short version

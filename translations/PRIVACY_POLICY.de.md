@@ -2,8 +2,6 @@
 
 Version 11 — gültig ab 15. Dezember 2026
 
-> Dieses Dokument wurde vom Entwickler in Anlehnung an frei lizenzierte Richtlinien verfasst. Es wurde nicht von einem Anwalt geprüft.
-
 > Dieses Dokument ist eine Übersetzung der englischen Datenschutzerklärung. Sie soll dir das Verständnis erleichtern. Wenn diese Übersetzung vom englischen Text abweicht, gilt der englische Text.
 
 ## 1. Kurzfassung

@@ -2,8 +2,6 @@
 
 Versão 11 — em vigor a partir de 15 de dezembro de 2026
 
-> Este documento foi redigido pelo desenvolvedor com base em políticas de licença aberta. Ele não foi revisado por um advogado.
-
 > Este documento é uma tradução do texto original em inglês, oferecida para ajudar você. Se esta tradução for diferente do texto em inglês, vale o texto em inglês.
 
 ## 1. Versão resumida

@@ -2,8 +2,6 @@
 
 Version 9 — effective 13 December 2026
 
-> This document was written by the developer with reference to openly licensed policies. It has not been reviewed by a lawyer.
-
 ## 1. What ChoirNote is, and who provides it
 
 ChoirNote is a tool for personal music practice and education. It costs nothing to use and is paid for by advertising. It plays the voices of a song (for example soprano, alto, tenor and bass) on a piano sound so that you can practise your part.

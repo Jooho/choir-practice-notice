@@ -2,8 +2,6 @@
 
 Bersyon 11 — may bisa simula 15 Disyembre 2026
 
-> Isinulat ang dokumentong ito ng developer batay sa mga patakarang may bukas na lisensya (openly licensed). Hindi pa ito nasuri ng isang abogado.
-
 > Ang dokumentong ito ay salin ng Patakaran sa Privacy na nakasulat sa Ingles. Ibinigay ang saling ito para matulungan ka; kung may pagkakaiba ang saling ito at ang tekstong Ingles, ang tekstong Ingles ang masusunod.
 
 ## 1. Maikling bersyon

@@ -2,8 +2,6 @@
 
 Versione 11 — in vigore dal 15 dicembre 2026
 
-> Questo documento è stato scritto dallo sviluppatore prendendo come riferimento informative con licenza aperta. Non è stato esaminato da un avvocato.
-
 > Questo documento è una traduzione del testo originale in inglese, fornita per aiutarti. Se questa traduzione è diversa dal testo inglese, vale il testo inglese.
 
 ## 1. In breve

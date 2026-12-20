@@ -2,8 +2,6 @@
 
 Wersja 11 — obowiązuje od 15 grudnia 2026 r.
 
-> Ten dokument został napisany przez twórcę aplikacji na podstawie zasad udostępnionych na otwartych licencjach. Nie został sprawdzony przez prawnika.
-
 > Ten dokument jest tłumaczeniem angielskiej polityki prywatności. Ma ułatwić Ci jej zrozumienie. Jeśli to tłumaczenie różni się od tekstu angielskiego, obowiązuje tekst angielski.
 
 ## 1. W skrócie
