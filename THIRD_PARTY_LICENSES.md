@@ -24,13 +24,14 @@ Video and sound encoding (H.264, AAC, Opus) is done by the encoders built into t
 
 The recognition server's source code is published under the AGPL-3.0 at https://github.com/Jooho/choir-notes-server
 
-- **homr** (optical music recognition, including its model weights) — AGPL-3.0 — https://github.com/liebharc/homr — the server's reading program is built on homr.
+- **homr** (optical music recognition) — AGPL-3.0; its model weights CC BY-SA 4.0 — https://github.com/liebharc/homr — the server's reading program is built on homr.
 - **music21** (reading MusicXML) — BSD-3-Clause — https://github.com/cuthbertLab/music21
 - **RapidOCR** and the PP-OCR text models (reading lyrics) — Apache-2.0 — https://github.com/RapidAI/RapidOCR
 - **ONNX Runtime** — MIT — https://onnxruntime.ai
 - **Pillow** (reading pictures) — MIT-CMU — https://python-pillow.org
 - **OpenCV** (`opencv-python-headless`) — Apache-2.0 — https://opencv.org
 - **NumPy** — BSD-3-Clause — https://numpy.org
+- **SciPy** (reading time signatures) — BSD-3-Clause — https://scipy.org
 - **FastAPI**, **Uvicorn**, **python-multipart** — MIT / BSD-3-Clause / Apache-2.0
 - Further Python packages installed as dependencies of the above, each under its own licence.
 

@@ -1,6 +1,6 @@
 # Copyright Policy
 
-Version 7 — effective 11 December 2026
+Version 8 — effective 13 December 2026
 
 ## 1. What the app does and does not do
 
@@ -9,7 +9,7 @@ ChoirNote is a tool for recognising sheet music and practising it. Music gets in
 - You bring it in, by photographing a score you have.
 - You open a song from the built-in Library, a set of about 145 old hymns that the developer prepared (see section 3).
 
-The app does not sell music. It shows advertising when the app is opened and after scores have been read, never on the screen that shows a score. It does not run a place where users publish content to each other. Scores you bring in stay on your device; the developer does not hold them.
+The app does not sell music. It shows advertising when the app is opened and now and then on the list of scores, never while a score is being read or on the screen that shows a score. It does not run a place where users publish content to each other. Scores you bring in stay on your device; the developer does not hold them.
 
 ## 2. Copyright still applies to what you bring in
 

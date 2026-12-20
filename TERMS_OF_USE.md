@@ -1,6 +1,6 @@
 # Terms of Use
 
-Version 9 — effective 13 December 2026
+Version 10 — effective 13 December 2026
 
 ## 1. What ChoirNote is, and who provides it
 
@@ -52,11 +52,11 @@ You are responsible for what you import, make and share with the app.
 
 The app shows advertising, which pays for the app and its server. The advertisements are supplied by Google (AdMob), not chosen one by one by the developer.
 
-- A full-screen advertisement may appear when you open the app (at most once a day, and not on the day you first use the app), now and then when you come back to your list of scores, and when you ask the app to read more pages of score than it will read free. You can close it and carry on.
-- Each advertisement you see lets the app read some pages of score for you free. The app says how many pages it will read free.
-- If you choose to watch one advertisement to its end, the app reads more pages free, and for some hours no advertisement appears when you open the app or now and then. The app says how many pages and for how long. This is offered only when such an advertisement is available. Free pages are not money, cannot be bought, sold or passed on, and are lost if the app or its data is removed.
+- A full-screen advertisement may appear when you open the app (at most once a day, and not on the day you first use the app) and now and then when you come back to your list of scores. You can close it and carry on.
+- Each of these advertisements lets the app read some pages of score for you free. The app says how many pages it will read free.
+- When you want more free pages, you may choose to watch one advertisement to its end. The app then reads more pages free, and for some hours no advertisement appears when you open the app or now and then. The app says how many pages and for how long. This is offered only when such an advertisement is available. Free pages are not money, cannot be bought, sold or passed on, and are lost if the app or its data is removed.
 - The app reads a limited number of pages of score for you each day, at no cost. The developer may change these numbers.
-- Advertisements are not shown on the screen where you read and play a score.
+- Advertisements are not shown while the app reads a score, or on the screen where you read and play a score.
 - The developer is not responsible for what an advertisement says or offers, or for the websites and apps it leads to. If you follow an advertisement, you deal with that advertiser, under their terms.
 - An advertisement is not a recommendation by the developer.
 - If you see an advertisement that is offensive or misleading, please tell the developer.
